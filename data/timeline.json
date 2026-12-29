@@ -1,0 +1,1416 @@
+[
+  {
+    "id": "timeline_eclairion",
+    "actor_id": "eclairion",
+    "event_type": "first_documented_appearance",
+    "date": "2025-02-07",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "entreprises",
+    "stance": "favorable",
+    "source_ids": [
+      "s09"
+    ],
+    "evidence_ids": [
+      "e_project",
+      "e_initial",
+      "e_finance",
+      "e_elec",
+      "e_water",
+      "e_client"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Développe le projet et défend la reconversion ; affiche 75 MW et 2032, annonces historiques et périmètres distincts.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_eclairion_besse",
+    "actor_id": "eclairion_besse",
+    "event_type": "first_documented_appearance",
+    "date": "2026-10-02",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "entreprises",
+    "stance": "favorable",
+    "source_ids": [
+      "s11"
+    ],
+    "evidence_ids": [
+      "e_reg",
+      "e_perm"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Entité juridique locale, bénéficiaire du permis cité et établissement siège identifié.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_hpc",
+    "actor_id": "hpc",
+    "event_type": "first_documented_appearance",
+    "date": "2025-02-07",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "entreprises",
+    "stance": "favorable",
+    "source_ids": [
+      "p_dept"
+    ],
+    "evidence_ids": [
+      "e_hpc",
+      "e_initial"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Filiale Éclairion présentée comme porteuse de la reconversion ; position autonome détaillée non documentée.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_cavalier",
+    "actor_id": "cavalier",
+    "event_type": "first_documented_appearance",
+    "date": "2025-02-13",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "entreprises",
+    "stance": "unknown",
+    "source_ids": [
+      "s23"
+    ],
+    "evidence_ids": [
+      "e_hpc"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Rôle capitalistique cité ; pas de déclaration personnelle sur les griefs.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_sabatino",
+    "actor_id": "sabatino",
+    "event_type": "first_documented_appearance",
+    "date": "2025-02-13",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "entreprises",
+    "stance": "favorable",
+    "source_ids": [
+      "s23"
+    ],
+    "evidence_ids": [
+      "e_hpc",
+      "e_project",
+      "e_rte"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Présente l’intérêt foncier et énergétique du site dans Le Journal des Entreprises.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_lepinois",
+    "actor_id": "lepinois",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "direct",
+    "category": "entreprises",
+    "stance": "favorable",
+    "source_ids": [
+      "s21"
+    ],
+    "evidence_ids": [
+      "e_lepinois"
+    ],
+    "confidence": "medium",
+    "date_basis": "Date exploitable non établie ; exclu du graphique.",
+    "summary": "Décrit la stratégie de reconversion industrielle du groupe ; pas d’attribution des 400 MW mosellans à Bessé.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_deneau",
+    "actor_id": "deneau",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "direct",
+    "category": "entreprises",
+    "stance": "favorable",
+    "source_ids": [
+      "s10",
+      "s12",
+      "s06",
+      "s13"
+    ],
+    "evidence_ids": [
+      "e_deneau",
+      "e_finance"
+    ],
+    "confidence": "medium",
+    "date_basis": "Date exploitable non établie ; exclu du graphique.",
+    "summary": "Présente le projet au conseil extraordinaire avec les dirigeants ; rôle exact à préciser.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_rte",
+    "actor_id": "rte",
+    "event_type": "first_documented_appearance",
+    "date": "2025-02-13",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "entreprises",
+    "stance": "neutral",
+    "source_ids": [
+      "s23"
+    ],
+    "evidence_ids": [
+      "e_rte"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Proximité d’un poste électrique citée ; modalités, puissance ferme et opinion de RTE non établies.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_dept72",
+    "actor_id": "dept72",
+    "event_type": "first_documented_appearance",
+    "date": "2025-02-07",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "institutions",
+    "stance": "favorable",
+    "source_ids": [
+      "p_dept"
+    ],
+    "evidence_ids": [
+      "e_initial",
+      "e_jobs"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Communique positivement sur l’arrivée du projet et les emplois potentiels.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_lemener",
+    "actor_id": "lemener",
+    "event_type": "first_documented_appearance",
+    "date": "2025-02-07",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "elus",
+    "stance": "favorable",
+    "source_ids": [
+      "p_dept"
+    ],
+    "evidence_ids": [
+      "e_initial"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Salue publiquement l’investissement et les perspectives de réindustrialisation le 7 février 2025.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_besse",
+    "actor_id": "besse",
+    "event_type": "first_documented_appearance",
+    "date": "2026-10-02",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "institutions",
+    "stance": "neutral",
+    "source_ids": [
+      "s11"
+    ],
+    "evidence_ids": [
+      "e_perm",
+      "e_mayors",
+      "e_finance"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Permis municipal et présentation au conseil ; pas de position unanime des élus déduite.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_bonneveau",
+    "actor_id": "bonneveau",
+    "event_type": "first_documented_appearance",
+    "date": "2026-10-02",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "institutions",
+    "stance": "neutral",
+    "source_ids": [
+      "s11"
+    ],
+    "evidence_ids": [
+      "e_perm",
+      "e_meeting"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Permis municipal documenté et salle accueillant la réunion ; rôles distincts d’un soutien politique.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_raluy",
+    "actor_id": "raluy",
+    "event_type": "first_documented_appearance",
+    "date": "2026-11-02",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "elus",
+    "stance": "favorable",
+    "source_ids": [
+      "s17"
+    ],
+    "evidence_ids": [
+      "e_mayors",
+      "e_perm"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Signataire du permis et accueil de la présentation du porteur ; favorable à la réalisation selon ses propos rapportés, sans inférer son avis sur chaque grief.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_huard",
+    "actor_id": "huard",
+    "event_type": "first_documented_appearance",
+    "date": "2026-11-02",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "elus",
+    "stance": "neutral",
+    "source_ids": [
+      "s17"
+    ],
+    "evidence_ids": [
+      "e_mayors",
+      "e_perm"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Signataire du permis selon la presse et auteur d’explications rapportées ; pas de position politique autonome établie.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_lacoche",
+    "actor_id": "lacoche",
+    "event_type": "first_documented_appearance",
+    "date": "2026-11-02",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "context",
+    "category": "elus",
+    "stance": "unknown",
+    "source_ids": [
+      "s17"
+    ],
+    "evidence_ids": [
+      "e_lacoche"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Un témoin rapporte que le projet était évoqué à ses vœux ; opinion non établie.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_pref72",
+    "actor_id": "pref72",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "direct",
+    "category": "institutions",
+    "stance": "neutral",
+    "source_ids": [
+      "p_water",
+      "s13",
+      "s02",
+      "s06",
+      "s12"
+    ],
+    "evidence_ids": [
+      "e_water",
+      "e_pref"
+    ],
+    "confidence": "high",
+    "date_basis": "Date exploitable non établie ; exclu du graphique.",
+    "summary": "Registre officiel : lettre d’accord et récépissé du 11 août ; texte intégral et prescription à vérifier.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_pref41",
+    "actor_id": "pref41",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "direct",
+    "category": "institutions",
+    "stance": "unknown",
+    "source_ids": [
+      "p_water",
+      "s12"
+    ],
+    "evidence_ids": [
+      "e_pref"
+    ],
+    "confidence": "medium",
+    "date_basis": "Date exploitable non établie ; exclu du graphique.",
+    "summary": "Destinataire institutionnel cité, rôle exact dans les actes environnementaux non établi.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_jallet",
+    "actor_id": "jallet",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "direct",
+    "category": "elus",
+    "stance": "unknown",
+    "source_ids": [
+      "p_water",
+      "s12"
+    ],
+    "evidence_ids": [
+      "e_pref"
+    ],
+    "confidence": "medium",
+    "date_basis": "Date exploitable non établie ; exclu du graphique.",
+    "summary": "Interpellé par les opposants ; mandat à la date du document et position personnelle non déduits.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_zimet",
+    "actor_id": "zimet",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "direct",
+    "category": "elus",
+    "stance": "unknown",
+    "source_ids": [
+      "p_water",
+      "s12"
+    ],
+    "evidence_ids": [
+      "e_pref"
+    ],
+    "confidence": "medium",
+    "date_basis": "Date exploitable non établie ; exclu du graphique.",
+    "summary": "Interpellé par les opposants ; mandat à la date du document et position personnelle non déduits.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_ta_orleans",
+    "actor_id": "ta_orleans",
+    "event_type": "first_documented_appearance",
+    "date": "2026-10-02",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "institutions",
+    "stance": "neutral",
+    "source_ids": [
+      "s11"
+    ],
+    "evidence_ids": [
+      "e_app",
+      "e_court"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Ordonnance du 2 octobre transmettant pour détermination de compétence ; ne statue pas sur le fond.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_ta_nantes",
+    "actor_id": "ta_nantes",
+    "event_type": "first_documented_appearance",
+    "date": "2026-10-02",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "institutions",
+    "stance": "neutral",
+    "source_ids": [
+      "s11"
+    ],
+    "evidence_ids": [
+      "e_court"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Dossier n°2618056-6 cité dans l’ordonnance ; pas de décision au fond documentée.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_ce",
+    "actor_id": "ce",
+    "event_type": "first_documented_appearance",
+    "date": "2026-10-02",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "institutions",
+    "stance": "neutral",
+    "source_ids": [
+      "s11"
+    ],
+    "evidence_ids": [
+      "e_court"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Transmission du dossier par Orléans afin de désigner la juridiction compétente ; décision ultérieure non documentée.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_vivantes",
+    "actor_id": "vivantes",
+    "event_type": "first_documented_appearance",
+    "date": "2026-09-18",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "associations",
+    "stance": "opposed",
+    "source_ids": [
+      "p_sweet"
+    ],
+    "evidence_ids": [
+      "e_vivantes",
+      "e_petition",
+      "e_meeting",
+      "e_water",
+      "e_elec",
+      "e_birds",
+      "e_jobs",
+      "e_third",
+      "e_nuisance"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Conteste le projet, demande réexamen des permis et étude d’impact ; pétition, réunion et démarche juridique avec les associations.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_jourdain",
+    "actor_id": "jourdain",
+    "event_type": "first_documented_appearance",
+    "date": "2026-09-18",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "associations",
+    "stance": "opposed",
+    "source_ids": [
+      "p_sweet"
+    ],
+    "evidence_ids": [
+      "e_jourdain",
+      "e_refere",
+      "e_third"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Conteste la puissance, les hypothèses hydriques et l’évaluation du projet ; soutient les démarches contentieuses.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_fne72",
+    "actor_id": "fne72",
+    "event_type": "first_documented_appearance",
+    "date": "2026-10-02",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "associations",
+    "stance": "opposed",
+    "source_ids": [
+      "s11"
+    ],
+    "evidence_ids": [
+      "e_app",
+      "e_court",
+      "e_vivantes"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Demande avec ATTAC et ATTAC 72 l’annulation du permis ; arguments environnementaux et soutien à ViVantes.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_fne",
+    "actor_id": "fne",
+    "event_type": "first_documented_appearance",
+    "date": "2026-09-18",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "associations",
+    "stance": "opposed",
+    "source_ids": [
+      "p_sweet"
+    ],
+    "evidence_ids": [
+      "e_vivantes",
+      "e_app",
+      "e_links"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Soutien de la mobilisation rapporté, procédure portée par FNE Sarthe ; ne pas assimiler les niveaux national et local.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_attac",
+    "actor_id": "attac",
+    "event_type": "first_documented_appearance",
+    "date": "2026-10-02",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "associations",
+    "stance": "opposed",
+    "source_ids": [
+      "s11"
+    ],
+    "evidence_ids": [
+      "e_app",
+      "e_vivantes",
+      "e_court"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Conteste le permis de Bonneveau avec les associations locales ; soutient les actions du collectif.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_attac72",
+    "actor_id": "attac72",
+    "event_type": "first_documented_appearance",
+    "date": "2026-10-02",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "associations",
+    "stance": "opposed",
+    "source_ids": [
+      "s11"
+    ],
+    "evidence_ids": [
+      "e_app",
+      "e_court"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Requérante dans l’affaire du permis ; soutien aux démarches locales.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_lehennanff",
+    "actor_id": "lehennanff",
+    "event_type": "first_documented_appearance",
+    "date": "2025-11-17",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "direct",
+    "category": "elus",
+    "stance": "favorable",
+    "source_ids": [
+      "s22"
+    ],
+    "evidence_ids": [
+      "e_minister",
+      "e_national"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Soutient le développement des implantations et l’annonce Éclairion pour Bessé et Bruyères au titre de la souveraineté.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_arjowiggins",
+    "actor_id": "arjowiggins",
+    "event_type": "first_documented_appearance",
+    "date": "2025-02-07",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "context",
+    "category": "entreprises",
+    "stance": "unknown",
+    "source_ids": [
+      "s09"
+    ],
+    "evidence_ids": [
+      "e_arjowiggins"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Ancien site fermé en 2019 ; pas d’implication dans l’exploitation du nouveau centre.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_manikheir",
+    "actor_id": "manikheir",
+    "event_type": "first_documented_appearance",
+    "date": "2025-02-07",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "context",
+    "category": "entreprises",
+    "stance": "unknown",
+    "source_ids": [
+      "s09"
+    ],
+    "evidence_ids": [
+      "e_arjowiggins"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Occupation distincte sur la même friche ; pas de partenariat numérique déduit. Variantes orthographiques dans la transcription.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_pmi",
+    "actor_id": "pmi",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "context",
+    "category": "entreprises",
+    "stance": "unknown",
+    "source_ids": [
+      "s06"
+    ],
+    "evidence_ids": [
+      "e_pmi"
+    ],
+    "confidence": "medium",
+    "date_basis": "Date exploitable non établie ; exclu du graphique.",
+    "summary": "Historique de cession rapporté ; pas de rôle actuel ni position sur le projet établi.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_tikehau",
+    "actor_id": "tikehau",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "context",
+    "category": "entreprises",
+    "stance": "unknown",
+    "source_ids": [
+      "s16",
+      "s15"
+    ],
+    "evidence_ids": [
+      "e_tikehau"
+    ],
+    "confidence": "low",
+    "date_basis": "Date exploitable non établie ; exclu du graphique.",
+    "summary": "Participation spécifique au financement local non confirmée ; vigilance, pas un lien contractuel établi.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_ruffin",
+    "actor_id": "ruffin",
+    "event_type": "first_documented_appearance",
+    "date": "2026-10-10",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "context",
+    "category": "elus",
+    "stance": "opposed",
+    "source_ids": [
+      "s19"
+    ],
+    "evidence_ids": [
+      "e_context"
+    ],
+    "confidence": "medium",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Proposition de moratoire sur les data centers non souverains ; position sur Bessé non documentée. Contexte uniquement.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_allard",
+    "actor_id": "allard",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "context",
+    "category": "experts",
+    "stance": "unknown",
+    "source_ids": [
+      "s18",
+      "s19"
+    ],
+    "evidence_ids": [
+      "e_context"
+    ],
+    "confidence": "high",
+    "date_basis": "Date exploitable non établie ; exclu du graphique.",
+    "summary": "Analyse les mobilisations dans leur dimension mondiale ; pas de position locale établie.",
+    "is_aggregate": false,
+    "is_media": false
+  },
+  {
+    "id": "timeline_of",
+    "actor_id": "of",
+    "event_type": "first_documented_appearance",
+    "date": "2026-12-23",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "excluded",
+    "category": "medias",
+    "stance": "unknown",
+    "source_ids": [
+      "p_of"
+    ],
+    "evidence_ids": [
+      "e_press",
+      "e_jourdain",
+      "e_finance"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "is_aggregate": false,
+    "is_media": true
+  },
+  {
+    "id": "timeline_actu",
+    "actor_id": "actu",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "excluded",
+    "category": "medias",
+    "stance": "unknown",
+    "source_ids": [
+      "s02",
+      "s03",
+      "s04",
+      "s05",
+      "s07",
+      "s09",
+      "s10",
+      "s13",
+      "s14",
+      "s15",
+      "s16",
+      "s17",
+      "s18",
+      "s19",
+      "s20",
+      "s21",
+      "s22",
+      "s23",
+      "p_of",
+      "p_sweet",
+      "p_sweet25",
+      "s11"
+    ],
+    "evidence_ids": [
+      "e_press",
+      "e_court"
+    ],
+    "confidence": "high",
+    "date_basis": "Date exploitable non établie ; exclu du graphique.",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "is_aggregate": false,
+    "is_media": true
+  },
+  {
+    "id": "timeline_cats",
+    "actor_id": "cats",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "excluded",
+    "category": "medias",
+    "stance": "unknown",
+    "source_ids": [
+      "s02",
+      "s03",
+      "s04",
+      "s05",
+      "s07",
+      "s09",
+      "s10",
+      "s13",
+      "s14",
+      "s15",
+      "s16",
+      "s17",
+      "s18",
+      "s19",
+      "s20",
+      "s21",
+      "s22",
+      "s23",
+      "p_of",
+      "p_sweet",
+      "p_sweet25",
+      "s12",
+      "s06"
+    ],
+    "evidence_ids": [
+      "e_press",
+      "e_petition"
+    ],
+    "confidence": "high",
+    "date_basis": "Date exploitable non établie ; exclu du graphique.",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "is_aggregate": false,
+    "is_media": true
+  },
+  {
+    "id": "timeline_globenet",
+    "actor_id": "globenet",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "excluded",
+    "category": "medias",
+    "stance": "unknown",
+    "source_ids": [
+      "s06",
+      "s17",
+      "s14",
+      "s15",
+      "s16",
+      "s05",
+      "s07",
+      "s12",
+      "p_sweet"
+    ],
+    "evidence_ids": [
+      "e_meeting",
+      "e_vivantes"
+    ],
+    "confidence": "high",
+    "date_basis": "Date exploitable non établie ; exclu du graphique.",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "is_aggregate": false,
+    "is_media": true
+  },
+  {
+    "id": "timeline_mille",
+    "actor_id": "mille",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "excluded",
+    "category": "medias",
+    "stance": "unknown",
+    "source_ids": [
+      "s07",
+      "s15",
+      "s16",
+      "s02",
+      "s03",
+      "s04",
+      "s05",
+      "s09",
+      "s10",
+      "s13",
+      "s14",
+      "s17",
+      "s18",
+      "s19",
+      "s20",
+      "s21",
+      "s22",
+      "s23",
+      "p_of",
+      "p_sweet",
+      "p_sweet25"
+    ],
+    "evidence_ids": [
+      "e_militant",
+      "e_press"
+    ],
+    "confidence": "high",
+    "date_basis": "Date exploitable non établie ; exclu du graphique.",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "is_aggregate": false,
+    "is_media": true
+  },
+  {
+    "id": "timeline_ici",
+    "actor_id": "ici",
+    "event_type": "first_documented_appearance",
+    "date": "2025-02-07",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "excluded",
+    "category": "medias",
+    "stance": "unknown",
+    "source_ids": [
+      "s09"
+    ],
+    "evidence_ids": [
+      "e_initial",
+      "e_press",
+      "e_refere"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "is_aggregate": false,
+    "is_media": true
+  },
+  {
+    "id": "timeline_inter",
+    "actor_id": "inter",
+    "event_type": "first_documented_appearance",
+    "date": "2026-10-10",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "excluded",
+    "category": "medias",
+    "stance": "unknown",
+    "source_ids": [
+      "s19"
+    ],
+    "evidence_ids": [
+      "e_press",
+      "e_meeting",
+      "e_context"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "is_aggregate": false,
+    "is_media": true
+  },
+  {
+    "id": "timeline_revper",
+    "actor_id": "revper",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "excluded",
+    "category": "medias",
+    "stance": "unknown",
+    "source_ids": [
+      "s02",
+      "s03",
+      "s04",
+      "s05",
+      "s07",
+      "s09",
+      "s10",
+      "s13",
+      "s14",
+      "s15",
+      "s16",
+      "s17",
+      "s18",
+      "s19",
+      "s20",
+      "s21",
+      "s22",
+      "s23",
+      "p_of",
+      "p_sweet",
+      "p_sweet25"
+    ],
+    "evidence_ids": [
+      "e_press",
+      "e_militant"
+    ],
+    "confidence": "high",
+    "date_basis": "Date exploitable non établie ; exclu du graphique.",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "is_aggregate": false,
+    "is_media": true
+  },
+  {
+    "id": "timeline_anticap",
+    "actor_id": "anticap",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "excluded",
+    "category": "medias",
+    "stance": "unknown",
+    "source_ids": [
+      "s02",
+      "s03",
+      "s04",
+      "s05",
+      "s07",
+      "s09",
+      "s10",
+      "s13",
+      "s14",
+      "s15",
+      "s16",
+      "s17",
+      "s18",
+      "s19",
+      "s20",
+      "s21",
+      "s22",
+      "s23",
+      "p_of",
+      "p_sweet",
+      "p_sweet25"
+    ],
+    "evidence_ids": [
+      "e_press",
+      "e_militant"
+    ],
+    "confidence": "high",
+    "date_basis": "Date exploitable non établie ; exclu du graphique.",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "is_aggregate": false,
+    "is_media": true
+  },
+  {
+    "id": "timeline_nr",
+    "actor_id": "nr",
+    "event_type": "first_documented_appearance",
+    "date": "2026-11-02",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "excluded",
+    "category": "medias",
+    "stance": "unknown",
+    "source_ids": [
+      "s17"
+    ],
+    "evidence_ids": [
+      "e_meeting",
+      "e_press"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "is_aggregate": false,
+    "is_media": true
+  },
+  {
+    "id": "timeline_huma",
+    "actor_id": "huma",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "excluded",
+    "category": "medias",
+    "stance": "unknown",
+    "source_ids": [
+      "s18",
+      "s19",
+      "s02",
+      "s03",
+      "s04",
+      "s05",
+      "s07",
+      "s09",
+      "s10",
+      "s13",
+      "s14",
+      "s15",
+      "s16",
+      "s17",
+      "s20",
+      "s21",
+      "s22",
+      "s23",
+      "p_of",
+      "p_sweet",
+      "p_sweet25"
+    ],
+    "evidence_ids": [
+      "e_context",
+      "e_press"
+    ],
+    "confidence": "high",
+    "date_basis": "Date exploitable non établie ; exclu du graphique.",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "is_aggregate": false,
+    "is_media": true
+  },
+  {
+    "id": "timeline_tribune",
+    "actor_id": "tribune",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "excluded",
+    "category": "medias",
+    "stance": "unknown",
+    "source_ids": [
+      "s08",
+      "s20",
+      "s21",
+      "s22",
+      "s02",
+      "s03",
+      "s04",
+      "s05",
+      "s07",
+      "s09",
+      "s10",
+      "s13",
+      "s14",
+      "s15",
+      "s16",
+      "s17",
+      "s18",
+      "s19",
+      "s23",
+      "p_of",
+      "p_sweet",
+      "p_sweet25"
+    ],
+    "evidence_ids": [
+      "e_national",
+      "e_press"
+    ],
+    "confidence": "high",
+    "date_basis": "Date exploitable non établie ; exclu du graphique.",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "is_aggregate": false,
+    "is_media": true
+  },
+  {
+    "id": "timeline_rl",
+    "actor_id": "rl",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "excluded",
+    "category": "medias",
+    "stance": "unknown",
+    "source_ids": [
+      "s21",
+      "s02",
+      "s03",
+      "s04",
+      "s05",
+      "s07",
+      "s09",
+      "s10",
+      "s13",
+      "s14",
+      "s15",
+      "s16",
+      "s17",
+      "s18",
+      "s19",
+      "s20",
+      "s22",
+      "s23",
+      "p_of",
+      "p_sweet",
+      "p_sweet25"
+    ],
+    "evidence_ids": [
+      "e_lepinois",
+      "e_press"
+    ],
+    "confidence": "high",
+    "date_basis": "Date exploitable non établie ; exclu du graphique.",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "is_aggregate": false,
+    "is_media": true
+  },
+  {
+    "id": "timeline_franceinfo",
+    "actor_id": "franceinfo",
+    "event_type": "first_documented_appearance",
+    "date": "2025-11-17",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "excluded",
+    "category": "medias",
+    "stance": "unknown",
+    "source_ids": [
+      "s22"
+    ],
+    "evidence_ids": [
+      "e_national",
+      "e_press"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "is_aggregate": false,
+    "is_media": true
+  },
+  {
+    "id": "timeline_jde",
+    "actor_id": "jde",
+    "event_type": "first_documented_appearance",
+    "date": "2025-02-13",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "excluded",
+    "category": "medias",
+    "stance": "unknown",
+    "source_ids": [
+      "s23"
+    ],
+    "evidence_ids": [
+      "e_hpc",
+      "e_press"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "is_aggregate": false,
+    "is_media": true
+  },
+  {
+    "id": "timeline_sweet",
+    "actor_id": "sweet",
+    "event_type": "first_documented_appearance",
+    "date": "2025-02-09",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "excluded",
+    "category": "medias",
+    "stance": "unknown",
+    "source_ids": [
+      "p_sweet25"
+    ],
+    "evidence_ids": [
+      "e_jourdain",
+      "e_initial"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "is_aggregate": false,
+    "is_media": true
+  },
+  {
+    "id": "timeline_greenvoice",
+    "actor_id": "greenvoice",
+    "event_type": "first_documented_appearance",
+    "date": null,
+    "date_precision": "unknown",
+    "status": "undated",
+    "scope": "excluded",
+    "category": "medias",
+    "stance": "unknown",
+    "source_ids": [
+      "s12",
+      "s06",
+      "s05",
+      "s03",
+      "s07",
+      "s14",
+      "s17",
+      "p_sweet",
+      "s15"
+    ],
+    "evidence_ids": [
+      "e_petition",
+      "e_vivantes"
+    ],
+    "confidence": "high",
+    "date_basis": "Date exploitable non établie ; exclu du graphique.",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "is_aggregate": false,
+    "is_media": true
+  },
+  {
+    "id": "timeline_pappers",
+    "actor_id": "pappers",
+    "event_type": "first_documented_appearance",
+    "date": "2026-10-02",
+    "date_precision": "day",
+    "status": "confirmed",
+    "scope": "excluded",
+    "category": "medias",
+    "stance": "unknown",
+    "source_ids": [
+      "s11"
+    ],
+    "evidence_ids": [
+      "e_court"
+    ],
+    "confidence": "high",
+    "date_basis": "Première référence datée qualifiée dans les preuves retenues, non première apparition réelle.",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "is_aggregate": false,
+    "is_media": true
+  }
+]

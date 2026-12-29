@@ -1,0 +1,394 @@
+{
+  "intro": "Les critiques suivantes sont attribuées aux acteurs qui les formulent. Elles ne prouvent ni une irrégularité judiciaire, ni un impact mesuré, ni une opposition majoritaire.",
+  "griefs": [
+    {
+      "id": "g01",
+      "title": "Électricité et dimensionnement",
+      "text": "Le collectif conteste la consommation et les puissances présentées ; 150 MW est son hypothèse. Comparer les définitions de puissance et le fonctionnement réel.",
+      "evidence_ids": [
+        "e_elec",
+        "e_env"
+      ],
+      "source_ids": [
+        "p_site",
+        "p_dept",
+        "s04",
+        "s12",
+        "s13",
+        "s06",
+        "s16",
+        "s15"
+      ]
+    },
+    {
+      "id": "g02",
+      "title": "Eau et Braye",
+      "text": "ViVantes conteste la simulation du porteur et craint des prélèvements en période chaude. Les volumes annuels ne sont pas directement comparables au débit maximal.",
+      "evidence_ids": [
+        "e_water",
+        "e_flow"
+      ],
+      "source_ids": [
+        "p_water",
+        "s13",
+        "s02",
+        "s06",
+        "s12",
+        "s04",
+        "s15"
+      ]
+    },
+    {
+      "id": "g03",
+      "title": "Biodiversité",
+      "text": "Des destructions de nids sont alléguées ; nombre, date et régularité contestés ou non confirmés. Le collectif demande une analyse des impacts sur les espèces.",
+      "evidence_ids": [
+        "e_birds",
+        "e_env"
+      ],
+      "source_ids": [
+        "s03",
+        "s12",
+        "s06",
+        "s15",
+        "s16",
+        "s04"
+      ]
+    },
+    {
+      "id": "g04",
+      "title": "Nuisances et chaleur",
+      "text": "Bruit, éclairage, humidité et rejets de chaleur sont au cœur des griefs. Ne pas extrapoler les témoignages de Bruyères comme effets constatés à Bessé.",
+      "evidence_ids": [
+        "e_nuisance",
+        "e_env"
+      ],
+      "source_ids": [
+        "s06",
+        "s07",
+        "s12",
+        "s15",
+        "s16",
+        "s04"
+      ]
+    },
+    {
+      "id": "g05",
+      "title": "Concertation et autorisations",
+      "text": "ViVantes reproche un déficit d’information et d’évaluation ; FNE et Attac portent des recours. La réunion citoyenne et les actes administratifs ne suffisent pas à établir l’existence ou l’absence de toutes les obligations.",
+      "evidence_ids": [
+        "e_vivantes",
+        "e_meeting",
+        "e_perm",
+        "e_app",
+        "e_court",
+        "e_third"
+      ],
+      "source_ids": [
+        "s06",
+        "s07",
+        "s12",
+        "s14",
+        "s17",
+        "p_sweet",
+        "s15",
+        "s16",
+        "s05",
+        "s11",
+        "s03",
+        "s04",
+        "s13",
+        "s02"
+      ]
+    },
+    {
+      "id": "g06",
+      "title": "Emplois, retombées et souveraineté",
+      "text": "Les emplois présentés par le projet contrastent avec les estimations de ViVantes. Les clients locaux et retombées nettes restent inconnus ; le porteur et la ministre défendent une infrastructure stratégique.",
+      "evidence_ids": [
+        "e_jobs",
+        "e_client",
+        "e_minister",
+        "e_finance"
+      ],
+      "source_ids": [
+        "s09",
+        "s23",
+        "s10",
+        "s13",
+        "s06",
+        "s16",
+        "s08",
+        "s22",
+        "s12"
+      ]
+    }
+  ],
+  "vigilance": [
+    {
+      "id": "v01",
+      "title": "État des autorisations",
+      "text": "Obtenir les deux permis et leurs annexes, le récépissé et la lettre d’accord eau, éventuelles dérogations faune, dispositions ICPE et prescriptions.",
+      "evidence_ids": [
+        "e_perm",
+        "e_water",
+        "e_birds",
+        "e_env"
+      ],
+      "source_ids": [
+        "s11",
+        "s03",
+        "s04",
+        "s17",
+        "p_water",
+        "s13",
+        "s02",
+        "s06",
+        "s12",
+        "s15",
+        "s16"
+      ]
+    },
+    {
+      "id": "v02",
+      "title": "État juridictionnel",
+      "text": "Vérifier décision d’attribution de compétence du Conseil d’État, dossiers au fond, audience de référé du 6 janvier et décision. Ne pas confondre transmission avec jugement.",
+      "evidence_ids": [
+        "e_court",
+        "e_refere"
+      ],
+      "source_ids": [
+        "s11",
+        "s03",
+        "s13",
+        "s02",
+        "p_of"
+      ]
+    },
+    {
+      "id": "v03",
+      "title": "Recours loi sur l’eau",
+      "text": "Vérifier la nature exacte des démarches d’octobre et celle annoncée pour janvier ; les sources sont contradictoires.",
+      "evidence_ids": [
+        "e_third"
+      ],
+      "source_ids": [
+        "s13",
+        "s02",
+        "s06",
+        "s15",
+        "s17"
+      ]
+    },
+    {
+      "id": "v04",
+      "title": "Puissance et raccordement",
+      "text": "Clarifier MW IT, puissance électrique appelée, PUE, capacité finale, phases, groupe(s) de secours, puissance contractualisée et jalons RTE.",
+      "evidence_ids": [
+        "e_elec",
+        "e_rte",
+        "e_env"
+      ],
+      "source_ids": [
+        "p_site",
+        "p_dept",
+        "s04",
+        "s12",
+        "s13",
+        "s06",
+        "s16",
+        "s23",
+        "s15"
+      ]
+    },
+    {
+      "id": "v05",
+      "title": "Eau et sécheresse",
+      "text": "Vérifier hypothèses météo, seuils étiage, volumes prélevés/rejetés/consommés, débit maximal, techniques de refroidissement, restrictions et monitoring.",
+      "evidence_ids": [
+        "e_water",
+        "e_flow"
+      ],
+      "source_ids": [
+        "p_water",
+        "s13",
+        "s02",
+        "s06",
+        "s12",
+        "s04",
+        "s15"
+      ]
+    },
+    {
+      "id": "v06",
+      "title": "Biodiversité",
+      "text": "Obtenir le calendrier des travaux, espèces protégées, nombre de nids, actes éventuels et suivi des compensations. Les accusations ne sont pas des décisions constatant une infraction.",
+      "evidence_ids": [
+        "e_birds"
+      ],
+      "source_ids": [
+        "s03",
+        "s12",
+        "s06",
+        "s15",
+        "s16"
+      ]
+    },
+    {
+      "id": "v07",
+      "title": "Chaleur, refroidissement et bruit",
+      "text": "Vérifier modélisations, émissions acoustiques, rejets thermiques, valorisation chaleur et mesures effectives une fois en service.",
+      "evidence_ids": [
+        "e_nuisance",
+        "e_env"
+      ],
+      "source_ids": [
+        "s06",
+        "s07",
+        "s12",
+        "s15",
+        "s16",
+        "s04"
+      ]
+    },
+    {
+      "id": "v08",
+      "title": "Chantier et livraison",
+      "text": "Actualiser état des travaux et tranches, date de livraison, capacité opérationnelle et éventuel accès client.",
+      "evidence_ids": [
+        "e_project",
+        "e_work",
+        "e_finance"
+      ],
+      "source_ids": [
+        "p_site",
+        "p_portfolio",
+        "s23",
+        "s09",
+        "s10",
+        "s03",
+        "s12",
+        "s06",
+        "s16",
+        "s13",
+        "p_of"
+      ]
+    },
+    {
+      "id": "v09",
+      "title": "Emplois et retombées",
+      "text": "Distinguer chantier, salariés d’Éclairion, prestataires et locataires, directs/indirects et emplois nets ; documenter fiscalité locale.",
+      "evidence_ids": [
+        "e_jobs",
+        "e_arjowiggins"
+      ],
+      "source_ids": [
+        "s09",
+        "s23",
+        "s10",
+        "s13",
+        "s06",
+        "s16",
+        "s15"
+      ]
+    },
+    {
+      "id": "v10",
+      "title": "Financement et clients",
+      "text": "Documenter financeurs, engagements fermes, tranches, périmètres 600 M€ et Choose France ; aucun client local confirmé.",
+      "evidence_ids": [
+        "e_finance",
+        "e_national",
+        "e_tikehau",
+        "e_client"
+      ],
+      "source_ids": [
+        "s10",
+        "s12",
+        "s06",
+        "s13",
+        "s08",
+        "s20",
+        "s21",
+        "s22",
+        "s16",
+        "s15",
+        "s23"
+      ]
+    },
+    {
+      "id": "v11",
+      "title": "Dialogue territorial",
+      "text": "Suivre réunions officielles, réponses des communes, modalités de participation, pétition avec date des comptages.",
+      "evidence_ids": [
+        "e_mayors",
+        "e_meeting",
+        "e_petition"
+      ],
+      "source_ids": [
+        "s03",
+        "s10",
+        "s17",
+        "s15",
+        "s11",
+        "s06",
+        "s14",
+        "s16",
+        "s05",
+        "s12"
+      ]
+    },
+    {
+      "id": "v12",
+      "title": "Coalitions et contexte",
+      "text": "Identifier les organisations avec des preuves directes ; ne pas transposer les acteurs ou décisions des dossiers Rovaltain, Fouju, Bruyères ou Moselle.",
+      "evidence_ids": [
+        "e_links",
+        "e_context",
+        "e_lepinois"
+      ],
+      "source_ids": [
+        "s06",
+        "s16",
+        "s18",
+        "s19",
+        "s21"
+      ]
+    },
+    {
+      "id": "v13",
+      "title": "Qualité documentaire",
+      "text": "Plusieurs résumés, une transcription tronquée, des reprises et dates inconnues. Compléter les sources primaires, ne pas confondre publication et collecte.",
+      "evidence_ids": [
+        "e_press",
+        "e_meeting",
+        "e_third"
+      ],
+      "source_ids": [
+        "s02",
+        "s03",
+        "s04",
+        "s05",
+        "s07",
+        "s09",
+        "s10",
+        "s13",
+        "s14",
+        "s15",
+        "s16",
+        "s17",
+        "s18",
+        "s19",
+        "s20",
+        "s21",
+        "s22",
+        "s23",
+        "p_of",
+        "p_sweet",
+        "p_sweet25",
+        "s06"
+      ]
+    }
+  ],
+  "updated_at": "2026-12-29"
+}

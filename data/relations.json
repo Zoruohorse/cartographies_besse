@@ -1,0 +1,792 @@
+[
+  {
+    "id": "r001",
+    "source_id": "eclairion",
+    "target_id": "project_besse",
+    "type": "Porteur du projet",
+    "summary": "Développe le centre de calcul.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_project"
+    ]
+  },
+  {
+    "id": "r002",
+    "source_id": "eclairion_besse",
+    "target_id": "project_besse",
+    "type": "Porteur du projet",
+    "summary": "Entité locale bénéficiaire du permis.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_reg",
+      "e_perm"
+    ]
+  },
+  {
+    "id": "r003",
+    "source_id": "dept72",
+    "target_id": "project_besse",
+    "type": "Soutien",
+    "summary": "Communication favorable du Département.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_initial"
+    ]
+  },
+  {
+    "id": "r004",
+    "source_id": "rte",
+    "target_id": "project_besse",
+    "type": "Raccordement électrique",
+    "summary": "Poste proche identifié ; contrat non établi.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_rte"
+    ]
+  },
+  {
+    "id": "r005",
+    "source_id": "besse",
+    "target_id": "project_besse",
+    "type": "Instruction administrative",
+    "summary": "Commune d’implantation et permis.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_perm"
+    ]
+  },
+  {
+    "id": "r006",
+    "source_id": "bonneveau",
+    "target_id": "project_besse",
+    "type": "Instruction administrative",
+    "summary": "Commune d’implantation et permis.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_perm"
+    ]
+  },
+  {
+    "id": "r007",
+    "source_id": "pref72",
+    "target_id": "project_besse",
+    "type": "Instruction administrative",
+    "summary": "Registre eau et lettre d’accord.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_water"
+    ]
+  },
+  {
+    "id": "r008",
+    "source_id": "pref41",
+    "target_id": "project_besse",
+    "type": "Mention / demande de débat",
+    "summary": "Interpellée dans la pétition.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_pref"
+    ]
+  },
+  {
+    "id": "r009",
+    "source_id": "vivantes",
+    "target_id": "project_besse",
+    "type": "Opposition documentée",
+    "summary": "Mobilisation contre le projet et demande de réexamen.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_vivantes",
+      "e_petition"
+    ]
+  },
+  {
+    "id": "r010",
+    "source_id": "fne72",
+    "target_id": "project_besse",
+    "type": "Recours contentieux",
+    "summary": "Requérante contre le permis.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_app"
+    ]
+  },
+  {
+    "id": "r011",
+    "source_id": "attac",
+    "target_id": "project_besse",
+    "type": "Recours contentieux",
+    "summary": "Requérante contre le permis.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_app"
+    ]
+  },
+  {
+    "id": "r012",
+    "source_id": "attac72",
+    "target_id": "project_besse",
+    "type": "Recours contentieux",
+    "summary": "Requérante contre le permis.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_app"
+    ]
+  },
+  {
+    "id": "r013",
+    "source_id": "ta_orleans",
+    "target_id": "project_besse",
+    "type": "Instruction juridictionnelle",
+    "summary": "Dossier permis de Bonneveau.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_court"
+    ]
+  },
+  {
+    "id": "r014",
+    "source_id": "ta_nantes",
+    "target_id": "project_besse",
+    "type": "Instruction juridictionnelle",
+    "summary": "Dossier connexe permis de Bessé.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_court"
+    ]
+  },
+  {
+    "id": "r015",
+    "source_id": "ce",
+    "target_id": "project_besse",
+    "type": "Instruction juridictionnelle",
+    "summary": "Saisi pour connexité et compétence.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_court"
+    ]
+  },
+  {
+    "id": "r016",
+    "source_id": "lehennanff",
+    "target_id": "project_besse",
+    "type": "Soutien",
+    "summary": "Déclaration favorable à l’implantation Éclairion.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_minister"
+    ]
+  },
+  {
+    "id": "r017",
+    "source_id": "arjowiggins",
+    "target_id": "project_besse",
+    "type": "Ancien site industriel",
+    "summary": "Réemploi de la friche de l’ancienne papeterie.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_arjowiggins",
+      "e_project"
+    ]
+  },
+  {
+    "id": "r018",
+    "source_id": "manikheir",
+    "target_id": "project_besse",
+    "type": "Contexte territorial",
+    "summary": "Activité industrielle voisine distincte.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_arjowiggins"
+    ]
+  },
+  {
+    "id": "r019",
+    "source_id": "pmi",
+    "target_id": "project_besse",
+    "type": "Contexte territorial",
+    "summary": "Historique foncier rapporté par ViVantes.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_pmi"
+    ]
+  },
+  {
+    "id": "r020",
+    "source_id": "lacoche",
+    "target_id": "project_besse",
+    "type": "Contexte territorial",
+    "summary": "Projet évoqué aux vœux selon un témoin.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_lacoche"
+    ]
+  },
+  {
+    "id": "r021",
+    "source_id": "ruffin",
+    "target_id": "project_besse",
+    "type": "Contexte territorial",
+    "summary": "Moratoire national ; pas de position spécifique locale.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_context"
+    ]
+  },
+  {
+    "id": "r022",
+    "source_id": "allard",
+    "target_id": "project_besse",
+    "type": "Analyse / données",
+    "summary": "Analyse générale des contestations.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_context"
+    ]
+  },
+  {
+    "id": "r023",
+    "source_id": "tikehau",
+    "target_id": "project_besse",
+    "type": "Contexte territorial",
+    "summary": "Financeur du groupe cité, engagement local non établi.",
+    "certainty": "low",
+    "evidence_ids": [
+      "e_tikehau"
+    ]
+  },
+  {
+    "id": "r024",
+    "source_id": "hpc",
+    "target_id": "eclairion",
+    "type": "Actionnariat",
+    "summary": "Éclairion présentée comme filiale de HPC.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_hpc"
+    ]
+  },
+  {
+    "id": "r025",
+    "source_id": "cavalier",
+    "target_id": "hpc",
+    "type": "Actionnariat",
+    "summary": "Fondateur et actionnaire majoritaire cité.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_hpc"
+    ]
+  },
+  {
+    "id": "r026",
+    "source_id": "sabatino",
+    "target_id": "eclairion",
+    "type": "Fonction professionnelle",
+    "summary": "Président cité en février 2025.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_hpc"
+    ]
+  },
+  {
+    "id": "r027",
+    "source_id": "lepinois",
+    "target_id": "eclairion",
+    "type": "Fonction professionnelle",
+    "summary": "PDG cité en novembre 2025.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_lepinois"
+    ]
+  },
+  {
+    "id": "r028",
+    "source_id": "deneau",
+    "target_id": "eclairion",
+    "type": "Fonction professionnelle",
+    "summary": "Dirigeant cité au conseil de novembre 2026.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_deneau"
+    ]
+  },
+  {
+    "id": "r029",
+    "source_id": "eclairion",
+    "target_id": "eclairion_besse",
+    "type": "Porteur du projet",
+    "summary": "Groupe et entité locale distincts.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_reg",
+      "e_project"
+    ]
+  },
+  {
+    "id": "r030",
+    "source_id": "lemener",
+    "target_id": "dept72",
+    "type": "Mandat",
+    "summary": "Président du Département s’exprimant au DOB 2025.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_initial"
+    ]
+  },
+  {
+    "id": "r031",
+    "source_id": "raluy",
+    "target_id": "besse",
+    "type": "Mandat",
+    "summary": "Maire cité par la presse.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_mayors"
+    ]
+  },
+  {
+    "id": "r032",
+    "source_id": "huard",
+    "target_id": "bonneveau",
+    "type": "Mandat",
+    "summary": "Maire cité par la presse.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_mayors"
+    ]
+  },
+  {
+    "id": "r033",
+    "source_id": "lacoche",
+    "target_id": "besse",
+    "type": "Mandat",
+    "summary": "Ancien maire, évocation du projet rapportée.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_lacoche"
+    ]
+  },
+  {
+    "id": "r034",
+    "source_id": "vivantes",
+    "target_id": "bonneveau",
+    "type": "Mention / demande de débat",
+    "summary": "Réunion publique du 31 octobre et pétition.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_meeting",
+      "e_petition"
+    ]
+  },
+  {
+    "id": "r035",
+    "source_id": "vivantes",
+    "target_id": "besse",
+    "type": "Mention / demande de débat",
+    "summary": "Pétition et demande de concertation.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_petition",
+      "e_mayors"
+    ]
+  },
+  {
+    "id": "r036",
+    "source_id": "vivantes",
+    "target_id": "pref72",
+    "type": "Mention / demande de débat",
+    "summary": "Interpellation, contestation eau.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_pref",
+      "e_third"
+    ]
+  },
+  {
+    "id": "r037",
+    "source_id": "vivantes",
+    "target_id": "pref41",
+    "type": "Mention / demande de débat",
+    "summary": "Pétition adressée à l’autorité.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_pref"
+    ]
+  },
+  {
+    "id": "r038",
+    "source_id": "vivantes",
+    "target_id": "jallet",
+    "type": "Mention / demande de débat",
+    "summary": "Destinataire nommé de la pétition.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_pref"
+    ]
+  },
+  {
+    "id": "r039",
+    "source_id": "vivantes",
+    "target_id": "zimet",
+    "type": "Mention / demande de débat",
+    "summary": "Destinataire nommé de la pétition.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_pref"
+    ]
+  },
+  {
+    "id": "r040",
+    "source_id": "jourdain",
+    "target_id": "vivantes",
+    "type": "Membre",
+    "summary": "Appartenance citée par Sweet FM et Ouest-France.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_jourdain"
+    ]
+  },
+  {
+    "id": "r041",
+    "source_id": "jourdain",
+    "target_id": "fne72",
+    "type": "Membre",
+    "summary": "Affiliation FNE Sarthe rapportée lors de la réunion.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_jourdain",
+      "e_vivantes"
+    ]
+  },
+  {
+    "id": "r042",
+    "source_id": "jourdain",
+    "target_id": "attac",
+    "type": "Membre",
+    "summary": "Affiliation Attac selon Ouest-France.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_jourdain"
+    ]
+  },
+  {
+    "id": "r043",
+    "source_id": "fne72",
+    "target_id": "vivantes",
+    "type": "Soutien",
+    "summary": "Accompagnement contentieux du collectif.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_app",
+      "e_vivantes"
+    ]
+  },
+  {
+    "id": "r044",
+    "source_id": "fne",
+    "target_id": "vivantes",
+    "type": "Soutien",
+    "summary": "Soutien FNE rapporté ; niveau national et local distingués.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_vivantes"
+    ]
+  },
+  {
+    "id": "r045",
+    "source_id": "attac",
+    "target_id": "vivantes",
+    "type": "Soutien",
+    "summary": "Soutien à la mobilisation et requête.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_app",
+      "e_vivantes"
+    ]
+  },
+  {
+    "id": "r046",
+    "source_id": "attac72",
+    "target_id": "vivantes",
+    "type": "Soutien",
+    "summary": "Appui contentieux du collectif.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_app",
+      "e_vivantes"
+    ]
+  },
+  {
+    "id": "r047",
+    "source_id": "ta_orleans",
+    "target_id": "ce",
+    "type": "Transmission juridictionnelle",
+    "summary": "Ordonnance de transmission du 2 octobre.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_court"
+    ]
+  },
+  {
+    "id": "r048",
+    "source_id": "ta_orleans",
+    "target_id": "ta_nantes",
+    "type": "Transmission juridictionnelle",
+    "summary": "Connexité des dossiers ; pas de transfert direct affirmé.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_court"
+    ]
+  },
+  {
+    "id": "r049",
+    "source_id": "fne72",
+    "target_id": "ta_orleans",
+    "type": "Recours contentieux",
+    "summary": "Requête en annulation du permis de Bonneveau.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_app"
+    ]
+  },
+  {
+    "id": "r050",
+    "source_id": "attac",
+    "target_id": "ta_orleans",
+    "type": "Recours contentieux",
+    "summary": "Requête en annulation du permis de Bonneveau.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_app"
+    ]
+  },
+  {
+    "id": "r051",
+    "source_id": "attac72",
+    "target_id": "ta_orleans",
+    "type": "Recours contentieux",
+    "summary": "Requête en annulation du permis de Bonneveau.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_app"
+    ]
+  },
+  {
+    "id": "r052",
+    "source_id": "of",
+    "target_id": "project_besse",
+    "type": "Source / couverture",
+    "summary": "Couverture, déclaration relayée ou document ; aucune adhésion politique implicite.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_press",
+      "e_jourdain",
+      "e_finance"
+    ]
+  },
+  {
+    "id": "r053",
+    "source_id": "actu",
+    "target_id": "project_besse",
+    "type": "Source / couverture",
+    "summary": "Couverture, déclaration relayée ou document ; aucune adhésion politique implicite.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_press",
+      "e_court"
+    ]
+  },
+  {
+    "id": "r054",
+    "source_id": "cats",
+    "target_id": "project_besse",
+    "type": "Source / couverture",
+    "summary": "Couverture, déclaration relayée ou document ; aucune adhésion politique implicite.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_press",
+      "e_petition"
+    ]
+  },
+  {
+    "id": "r055",
+    "source_id": "globenet",
+    "target_id": "project_besse",
+    "type": "Source / couverture",
+    "summary": "Couverture, déclaration relayée ou document ; aucune adhésion politique implicite.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_meeting",
+      "e_vivantes"
+    ]
+  },
+  {
+    "id": "r056",
+    "source_id": "mille",
+    "target_id": "project_besse",
+    "type": "Source / couverture",
+    "summary": "Couverture, déclaration relayée ou document ; aucune adhésion politique implicite.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_militant",
+      "e_press"
+    ]
+  },
+  {
+    "id": "r057",
+    "source_id": "ici",
+    "target_id": "project_besse",
+    "type": "Source / couverture",
+    "summary": "Couverture, déclaration relayée ou document ; aucune adhésion politique implicite.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_initial",
+      "e_press",
+      "e_refere"
+    ]
+  },
+  {
+    "id": "r058",
+    "source_id": "inter",
+    "target_id": "project_besse",
+    "type": "Source / couverture",
+    "summary": "Couverture, déclaration relayée ou document ; aucune adhésion politique implicite.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_press",
+      "e_meeting",
+      "e_context"
+    ]
+  },
+  {
+    "id": "r059",
+    "source_id": "revper",
+    "target_id": "project_besse",
+    "type": "Source / couverture",
+    "summary": "Couverture, déclaration relayée ou document ; aucune adhésion politique implicite.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_press",
+      "e_militant"
+    ]
+  },
+  {
+    "id": "r060",
+    "source_id": "anticap",
+    "target_id": "project_besse",
+    "type": "Source / couverture",
+    "summary": "Couverture, déclaration relayée ou document ; aucune adhésion politique implicite.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_press",
+      "e_militant"
+    ]
+  },
+  {
+    "id": "r061",
+    "source_id": "nr",
+    "target_id": "project_besse",
+    "type": "Source / couverture",
+    "summary": "Couverture, déclaration relayée ou document ; aucune adhésion politique implicite.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_meeting",
+      "e_press"
+    ]
+  },
+  {
+    "id": "r062",
+    "source_id": "huma",
+    "target_id": "project_besse",
+    "type": "Source / couverture",
+    "summary": "Couverture, déclaration relayée ou document ; aucune adhésion politique implicite.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_context",
+      "e_press"
+    ]
+  },
+  {
+    "id": "r063",
+    "source_id": "tribune",
+    "target_id": "project_besse",
+    "type": "Source / couverture",
+    "summary": "Couverture, déclaration relayée ou document ; aucune adhésion politique implicite.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_national",
+      "e_press"
+    ]
+  },
+  {
+    "id": "r064",
+    "source_id": "rl",
+    "target_id": "project_besse",
+    "type": "Source / couverture",
+    "summary": "Couverture, déclaration relayée ou document ; aucune adhésion politique implicite.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_lepinois",
+      "e_press"
+    ]
+  },
+  {
+    "id": "r065",
+    "source_id": "franceinfo",
+    "target_id": "project_besse",
+    "type": "Source / couverture",
+    "summary": "Couverture, déclaration relayée ou document ; aucune adhésion politique implicite.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_national",
+      "e_press"
+    ]
+  },
+  {
+    "id": "r066",
+    "source_id": "jde",
+    "target_id": "project_besse",
+    "type": "Source / couverture",
+    "summary": "Couverture, déclaration relayée ou document ; aucune adhésion politique implicite.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_hpc",
+      "e_press"
+    ]
+  },
+  {
+    "id": "r067",
+    "source_id": "sweet",
+    "target_id": "project_besse",
+    "type": "Source / couverture",
+    "summary": "Couverture, déclaration relayée ou document ; aucune adhésion politique implicite.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_jourdain",
+      "e_initial"
+    ]
+  },
+  {
+    "id": "r068",
+    "source_id": "greenvoice",
+    "target_id": "project_besse",
+    "type": "Source / couverture",
+    "summary": "Couverture, déclaration relayée ou document ; aucune adhésion politique implicite.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_petition",
+      "e_vivantes"
+    ]
+  },
+  {
+    "id": "r069",
+    "source_id": "pappers",
+    "target_id": "project_besse",
+    "type": "Source / couverture",
+    "summary": "Couverture, déclaration relayée ou document ; aucune adhésion politique implicite.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_court"
+    ]
+  }
+]

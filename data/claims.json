@@ -1,0 +1,747 @@
+[
+  {
+    "id": "claim_eclairion",
+    "subject_id": "eclairion",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "favorable",
+    "summary": "Développe le projet et défend la reconversion ; affiche 75 MW et 2032, annonces historiques et périmètres distincts.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_project",
+      "e_initial",
+      "e_finance",
+      "e_elec",
+      "e_water",
+      "e_client"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_eclairion_besse",
+    "subject_id": "eclairion_besse",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "favorable",
+    "summary": "Entité juridique locale, bénéficiaire du permis cité et établissement siège identifié.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_reg",
+      "e_perm"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_hpc",
+    "subject_id": "hpc",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "favorable",
+    "summary": "Filiale Éclairion présentée comme porteuse de la reconversion ; position autonome détaillée non documentée.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_hpc",
+      "e_initial"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_cavalier",
+    "subject_id": "cavalier",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Rôle capitalistique cité ; pas de déclaration personnelle sur les griefs.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_hpc"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_sabatino",
+    "subject_id": "sabatino",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "favorable",
+    "summary": "Présente l’intérêt foncier et énergétique du site dans Le Journal des Entreprises.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_hpc",
+      "e_project",
+      "e_rte"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_lepinois",
+    "subject_id": "lepinois",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "favorable",
+    "summary": "Décrit la stratégie de reconversion industrielle du groupe ; pas d’attribution des 400 MW mosellans à Bessé.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_lepinois"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_deneau",
+    "subject_id": "deneau",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "favorable",
+    "summary": "Présente le projet au conseil extraordinaire avec les dirigeants ; rôle exact à préciser.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_deneau",
+      "e_finance"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_rte",
+    "subject_id": "rte",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "neutral",
+    "summary": "Proximité d’un poste électrique citée ; modalités, puissance ferme et opinion de RTE non établies.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_rte"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_dept72",
+    "subject_id": "dept72",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "favorable",
+    "summary": "Communique positivement sur l’arrivée du projet et les emplois potentiels.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_initial",
+      "e_jobs"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_lemener",
+    "subject_id": "lemener",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "favorable",
+    "summary": "Salue publiquement l’investissement et les perspectives de réindustrialisation le 7 février 2025.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_initial"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_besse",
+    "subject_id": "besse",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "neutral",
+    "summary": "Permis municipal et présentation au conseil ; pas de position unanime des élus déduite.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_perm",
+      "e_mayors",
+      "e_finance"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_bonneveau",
+    "subject_id": "bonneveau",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "neutral",
+    "summary": "Permis municipal documenté et salle accueillant la réunion ; rôles distincts d’un soutien politique.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_perm",
+      "e_meeting"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_raluy",
+    "subject_id": "raluy",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "favorable",
+    "summary": "Signataire du permis et accueil de la présentation du porteur ; favorable à la réalisation selon ses propos rapportés, sans inférer son avis sur chaque grief.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_mayors",
+      "e_perm"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_huard",
+    "subject_id": "huard",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "neutral",
+    "summary": "Signataire du permis selon la presse et auteur d’explications rapportées ; pas de position politique autonome établie.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_mayors",
+      "e_perm"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_lacoche",
+    "subject_id": "lacoche",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Un témoin rapporte que le projet était évoqué à ses vœux ; opinion non établie.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_lacoche"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_pref72",
+    "subject_id": "pref72",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "neutral",
+    "summary": "Registre officiel : lettre d’accord et récépissé du 11 août ; texte intégral et prescription à vérifier.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_water",
+      "e_pref"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_pref41",
+    "subject_id": "pref41",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Destinataire institutionnel cité, rôle exact dans les actes environnementaux non établi.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_pref"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_jallet",
+    "subject_id": "jallet",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Interpellé par les opposants ; mandat à la date du document et position personnelle non déduits.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_pref"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_zimet",
+    "subject_id": "zimet",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Interpellé par les opposants ; mandat à la date du document et position personnelle non déduits.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_pref"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_ta_orleans",
+    "subject_id": "ta_orleans",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "neutral",
+    "summary": "Ordonnance du 2 octobre transmettant pour détermination de compétence ; ne statue pas sur le fond.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_app",
+      "e_court"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_ta_nantes",
+    "subject_id": "ta_nantes",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "neutral",
+    "summary": "Dossier n°2618056-6 cité dans l’ordonnance ; pas de décision au fond documentée.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_court"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_ce",
+    "subject_id": "ce",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "neutral",
+    "summary": "Transmission du dossier par Orléans afin de désigner la juridiction compétente ; décision ultérieure non documentée.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_court"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_vivantes",
+    "subject_id": "vivantes",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "opposed",
+    "summary": "Conteste le projet, demande réexamen des permis et étude d’impact ; pétition, réunion et démarche juridique avec les associations.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_vivantes",
+      "e_petition",
+      "e_meeting",
+      "e_water",
+      "e_elec",
+      "e_birds",
+      "e_jobs",
+      "e_third",
+      "e_nuisance"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_jourdain",
+    "subject_id": "jourdain",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "opposed",
+    "summary": "Conteste la puissance, les hypothèses hydriques et l’évaluation du projet ; soutient les démarches contentieuses.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_jourdain",
+      "e_refere",
+      "e_third"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_fne72",
+    "subject_id": "fne72",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "opposed",
+    "summary": "Demande avec ATTAC et ATTAC 72 l’annulation du permis ; arguments environnementaux et soutien à ViVantes.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_app",
+      "e_court",
+      "e_vivantes"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_fne",
+    "subject_id": "fne",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "opposed",
+    "summary": "Soutien de la mobilisation rapporté, procédure portée par FNE Sarthe ; ne pas assimiler les niveaux national et local.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_vivantes",
+      "e_app",
+      "e_links"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_attac",
+    "subject_id": "attac",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "opposed",
+    "summary": "Conteste le permis de Bonneveau avec les associations locales ; soutient les actions du collectif.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_app",
+      "e_vivantes",
+      "e_court"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_attac72",
+    "subject_id": "attac72",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "opposed",
+    "summary": "Requérante dans l’affaire du permis ; soutien aux démarches locales.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_app",
+      "e_court"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_lehennanff",
+    "subject_id": "lehennanff",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "favorable",
+    "summary": "Soutient le développement des implantations et l’annonce Éclairion pour Bessé et Bruyères au titre de la souveraineté.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_minister",
+      "e_national"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_arjowiggins",
+    "subject_id": "arjowiggins",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Ancien site fermé en 2019 ; pas d’implication dans l’exploitation du nouveau centre.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_arjowiggins"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_manikheir",
+    "subject_id": "manikheir",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Occupation distincte sur la même friche ; pas de partenariat numérique déduit. Variantes orthographiques dans la transcription.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_arjowiggins"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_pmi",
+    "subject_id": "pmi",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Historique de cession rapporté ; pas de rôle actuel ni position sur le projet établi.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_pmi"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_tikehau",
+    "subject_id": "tikehau",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Participation spécifique au financement local non confirmée ; vigilance, pas un lien contractuel établi.",
+    "certainty": "low",
+    "evidence_ids": [
+      "e_tikehau"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_ruffin",
+    "subject_id": "ruffin",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "opposed",
+    "summary": "Proposition de moratoire sur les data centers non souverains ; position sur Bessé non documentée. Contexte uniquement.",
+    "certainty": "medium",
+    "evidence_ids": [
+      "e_context"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_allard",
+    "subject_id": "allard",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Analyse les mobilisations dans leur dimension mondiale ; pas de position locale établie.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_context"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_of",
+    "subject_id": "of",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_press",
+      "e_jourdain",
+      "e_finance"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_actu",
+    "subject_id": "actu",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_press",
+      "e_court"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_cats",
+    "subject_id": "cats",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_press",
+      "e_petition"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_globenet",
+    "subject_id": "globenet",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_meeting",
+      "e_vivantes"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_mille",
+    "subject_id": "mille",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_militant",
+      "e_press"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_ici",
+    "subject_id": "ici",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_initial",
+      "e_press",
+      "e_refere"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_inter",
+    "subject_id": "inter",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_press",
+      "e_meeting",
+      "e_context"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_revper",
+    "subject_id": "revper",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_press",
+      "e_militant"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_anticap",
+    "subject_id": "anticap",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_press",
+      "e_militant"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_nr",
+    "subject_id": "nr",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_meeting",
+      "e_press"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_huma",
+    "subject_id": "huma",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_context",
+      "e_press"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_tribune",
+    "subject_id": "tribune",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_national",
+      "e_press"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_rl",
+    "subject_id": "rl",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_lepinois",
+      "e_press"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_franceinfo",
+    "subject_id": "franceinfo",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_national",
+      "e_press"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_jde",
+    "subject_id": "jde",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_hpc",
+      "e_press"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_sweet",
+    "subject_id": "sweet",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_jourdain",
+      "e_initial"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_greenvoice",
+    "subject_id": "greenvoice",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_petition",
+      "e_vivantes"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  },
+  {
+    "id": "claim_pappers",
+    "subject_id": "pappers",
+    "project_id": "project_besse",
+    "claim_type": "position",
+    "value": "unknown",
+    "summary": "Diffuse ou documente le dossier ; aucune position propre déduite de la couverture.",
+    "certainty": "high",
+    "evidence_ids": [
+      "e_court"
+    ],
+    "last_reviewed_at": "2026-12-29"
+  }
+]

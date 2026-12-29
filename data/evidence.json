@@ -1,0 +1,502 @@
+[
+  {
+    "id": "e_project",
+    "type": "documentary_summary",
+    "text": "Éclairion développe sur environ 9 ha de l’ancienne papeterie Arjowiggins un centre d’hébergement de calcul intensif pour l’IA, à cheval sur Bessé-sur-Braye et Bonneveau. Son site annonce 75 MW et une échéance 2032. Aucun fonctionnement commercial documenté.",
+    "source_id": "p_site",
+    "source_ids": [
+      "p_site",
+      "p_portfolio",
+      "s23",
+      "s09",
+      "s10"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_initial",
+    "type": "documentary_summary",
+    "text": "Le 7 février 2025, Dominique Le Mèner salue l’implantation annoncée par Éclairion (groupe HPC) : 600 M€ et 120 MW dans la communication départementale. Ces chiffres sont historiquement datés et ne démontrent ni dépense réalisée ni capacité livrée.",
+    "source_id": "p_dept",
+    "source_ids": [
+      "p_dept",
+      "s09",
+      "p_sweet25",
+      "s23"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_finance",
+    "type": "documentary_summary",
+    "text": "Au conseil extraordinaire du 24 novembre 2026, les dirigeants d’Éclairion cités par Ouest-France évoquent 600 M€ au total, dont 160 M€ débloqués pour la première tranche. Financement annoncé, non audité. Les 900 M€ avancés par ViVantes sont une estimation du collectif.",
+    "source_id": "s10",
+    "source_ids": [
+      "s10",
+      "s12",
+      "s06",
+      "s13"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_hpc",
+    "type": "documentary_summary",
+    "text": "Le Journal des Entreprises présente Éclairion comme une filiale de HPC, groupe fondé par Patrice Cavalier, actionnaire majoritaire, et François Sabatino comme président d’Éclairion dans l’article de février 2025. Les fonctions sont historiques.",
+    "source_id": "s23",
+    "source_ids": [
+      "s23",
+      "p_dept"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_reg",
+    "type": "documentary_summary",
+    "text": "L’annuaire officiel répertorie ECLAIRION BESSE (établissement siège créé le 2 septembre 2025). Le jugement nomme la société bénéficiaire du permis. L’entité locale est distinguée du groupe Éclairion et de ses futurs locataires.",
+    "source_id": "p_reg",
+    "source_ids": [
+      "p_reg",
+      "s11"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_arjowiggins",
+    "type": "documentary_summary",
+    "text": "L’ancienne papeterie Arjowiggins a fermé en 2019, avec plusieurs centaines d’emplois perdus (environ 580 à 700 selon les sources et périmètres). Le site comporte aussi une implantation industrielle distincte, Manikheir, citée pour la production de gants.",
+    "source_id": "s09",
+    "source_ids": [
+      "s09",
+      "s23",
+      "s06",
+      "s15",
+      "s16"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_pmi",
+    "type": "documentary_summary",
+    "text": "Dans la réunion, ViVantes rapporte que Papermill Industries (PMI) a acquis l’ancien site après la fermeture. Le rôle foncier historique est rapporté par le collectif ; aucune attribution d’un soutien au data center ni vérification du contrat de cession.",
+    "source_id": "s06",
+    "source_ids": [
+      "s06"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_elec",
+    "type": "documentary_summary",
+    "text": "Capacité de 75 MW sur le site officiel ; 120 MW dans l’annonce 2025. Les documents cités par la presse et le collectif évoquent 66 MW et une cible ou un pic de 123–124 MW ; ViVantes extrapole jusqu’à 150 MW. Périmètres IT, raccordement, appels et phases non harmonisés.",
+    "source_id": "p_site",
+    "source_ids": [
+      "p_site",
+      "p_dept",
+      "s04",
+      "s12",
+      "s13",
+      "s06",
+      "s16"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_rte",
+    "type": "documentary_summary",
+    "text": "Le Journal des Entreprises évoque un poste RTE à proximité comme atout de la friche. Aucun contrat, capacité réservée, calendrier ferme ou position de RTE sur le projet ne figure au corpus.",
+    "source_id": "s23",
+    "source_ids": [
+      "s23"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_water",
+    "type": "documentary_summary",
+    "text": "Le registre préfectoral recense la lettre d’accord du 11 août 2026 et le récépissé. Selon le porteur cité par les médias, 20 000 m³/an et jusqu’à 25 000 en année chaude ; ViVantes estime environ 50 000 m³/an avec ses hypothèses climatiques. Pas de mesure d’exploitation ; distinction prélèvement, rejet et consommation nette à vérifier.",
+    "source_id": "p_water",
+    "source_ids": [
+      "p_water",
+      "s13",
+      "s02",
+      "s06",
+      "s12"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_flow",
+    "type": "documentary_summary",
+    "text": "Ouest-France rapporte un débit maximal de 105 m³/h, distinct des volumes annuels. Le collectif questionne le refroidissement en période chaude et les effets sur le cours d’eau ; aucun seuil définitif ni effets mesurés déduits sans pièces techniques.",
+    "source_id": "s04",
+    "source_ids": [
+      "s04",
+      "s06",
+      "s12",
+      "s15"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_perm",
+    "type": "documentary_summary",
+    "text": "Les permis de construire ont été signés le 26 juin 2026 dans les deux communes selon la presse. L’ordonnance d’Orléans confirme le permis de Bonneveau n° PC 41020 26 00002 ; les auteurs des signatures sont Hugues Raluy et Mickaël Huard selon actu.fr. Un permis ne tranche pas toutes les obligations environnementales.",
+    "source_id": "s11",
+    "source_ids": [
+      "s11",
+      "s03",
+      "s04",
+      "s17"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_app",
+    "type": "documentary_summary",
+    "text": "France Nature Environnement Sarthe, ATTAC et ATTAC 72 demandent le 26 août 2026 l’annulation du permis de Bonneveau ; un dossier connexe est enregistré à Nantes pour Bessé. Le collectif ViVantes en soutient la démarche locale.",
+    "source_id": "s11",
+    "source_ids": [
+      "s11",
+      "s03",
+      "s04",
+      "s06",
+      "s15"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_court",
+    "type": "documentary_summary",
+    "text": "Le 2 octobre 2026, l’ordonnance n°2605354 du TA d’Orléans transmet le dossier au président de la section du contentieux du Conseil d’État afin de déterminer le tribunal compétent, en raison de la connexité avec Nantes (n°2618056-6). Ce n’est ni une annulation, ni un arrêt des travaux, ni une décision au fond.",
+    "source_id": "s11",
+    "source_ids": [
+      "s11",
+      "s03"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_refere",
+    "type": "documentary_summary",
+    "text": "Presse de décembre : référé déposé le 11 décembre 2026 pour demander la suspension ; audience annoncée le 6 janvier 2027. Aucun résultat connu au 29 décembre. Ne pas confondre deux permis, recours au fond et référé.",
+    "source_id": "s13",
+    "source_ids": [
+      "s13",
+      "s02",
+      "p_of"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_third",
+    "type": "documentary_summary",
+    "text": "ici annonce un possible recours loi sur l’eau en janvier 2027. Le résumé Ouest-France et des publications militantes emploient des formulations contradictoires (déposé, annoncé, ou déjà contesté en octobre). Faute de pièce de procédure récente, ne pas qualifier le dépôt d’acquis ; vérifier nature et date des démarches.",
+    "source_id": "s13",
+    "source_ids": [
+      "s13",
+      "s02",
+      "s06",
+      "s15",
+      "s17"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_work",
+    "type": "documentary_summary",
+    "text": "Les riverains et médias rapportent des travaux à l’été 2026, début août selon certaines sources, dès juillet selon la réunion. Le chantier est encore en cours d’après la presse de décembre ; aucun niveau de service opérationnel vérifié.",
+    "source_id": "s03",
+    "source_ids": [
+      "s03",
+      "s12",
+      "s06",
+      "s16",
+      "s13",
+      "p_of"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_birds",
+    "type": "documentary_summary",
+    "text": "Le collectif et la presse militante rapportent la destruction de nids d’hirondelles (150 dans la réunion et L’Anticapitaliste, 240 dans d’autres sources), évoquant une autorisation postérieure. Nombre, date, espèce, contenu des dérogations et éventuelle infraction restent à vérifier sur pièces.",
+    "source_id": "s03",
+    "source_ids": [
+      "s03",
+      "s12",
+      "s06",
+      "s15",
+      "s16"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_jobs",
+    "type": "documentary_summary",
+    "text": "Annonce initiale de 80–120 salariés selon ici ; d’autres articles évoquent 80–110 directs/indirects, 120–160 ou 120–180 selon phases. ici rapporte environ 60 pour la mairie et 20–30 selon ViVantes. Les périmètres diffèrent ; aucun bilan d’emploi net constaté.",
+    "source_id": "s09",
+    "source_ids": [
+      "s09",
+      "s23",
+      "s10",
+      "s13",
+      "s06",
+      "s16"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_vivantes",
+    "type": "documentary_summary",
+    "text": "ViVantes est un collectif intercommunal formé à l’été 2026, avec soutien de FNE et d’Attac. Il demande étude d’impact et concertation, conteste le projet et organise pétition, réunions, tracts et financement de recours. Des passages de réunion montrent des soutiens, pas une mesure de majorité locale.",
+    "source_id": "s06",
+    "source_ids": [
+      "s06",
+      "s07",
+      "s12",
+      "s14",
+      "s17",
+      "p_sweet",
+      "s15"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_petition",
+    "type": "documentary_summary",
+    "text": "Pétition ViVantes sur GreenVoice : demande de remise à plat des permis et consultation. Environ 1 900 signatures annoncées fin octobre/novembre, environ 5 800 rapportées dans actu.fr ; dates de comptage et signataires uniques non vérifiés.",
+    "source_id": "s12",
+    "source_ids": [
+      "s12",
+      "s06",
+      "s05",
+      "s03"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_meeting",
+    "type": "documentary_summary",
+    "text": "Le collectif organise une réunion le 31 octobre 2026 à Bonneveau ; la commune a mis à disposition une salle selon le collectif. Les comptes rendus divergent sur l’affluence (environ 130–170). Débat technique, collecte et pétition ; la tenue d’une réunion ne prouve pas une adhésion majoritaire.",
+    "source_id": "s06",
+    "source_ids": [
+      "s06",
+      "s17",
+      "s14",
+      "s15",
+      "s16",
+      "s05"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_jourdain",
+    "type": "documentary_summary",
+    "text": "Clément Jourdain, présenté par Ouest-France comme membre de FNE, Attac et ViVantes, critique les besoins d’énergie et d’eau, les calculs environnementaux et défend les recours. Interview datée du 18 septembre par Sweet FM.",
+    "source_id": "p_sweet",
+    "source_ids": [
+      "p_sweet",
+      "p_of",
+      "s02",
+      "s06",
+      "s13"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_mayors",
+    "type": "documentary_summary",
+    "text": "Hugues Raluy, maire de Bessé-sur-Braye, et Mickaël Huard, maire de Bonneveau, sont cités pour les permis. Raluy a accueilli la présentation des dirigeants en novembre et évoque un échange avec les opposants selon une reprise ; Huard a expliqué l’octroi du permis dans la presse rapportée. Ne pas déduire d’avis sur chaque grief.",
+    "source_id": "s03",
+    "source_ids": [
+      "s03",
+      "s10",
+      "s17",
+      "s15",
+      "s11"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_lacoche",
+    "type": "documentary_summary",
+    "text": "La Nouvelle République rapporte le témoignage d’un voisin selon lequel le projet avait été évoqué aux vœux de l’ancien maire Jacques Lacoche. Sa position personnelle n’est pas établie.",
+    "source_id": "s17",
+    "source_ids": [
+      "s17"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_pref",
+    "type": "documentary_summary",
+    "text": "Le registre de la préfecture de la Sarthe recense les pièces eau ; la pétition interpelle les élus et deux préfets, Sébastien Jallet et Joseph Zimet nommés comme destinataires. Cette désignation ne prouve ni responsabilité individuelle dans la procédure ni position politique actuelle.",
+    "source_id": "p_water",
+    "source_ids": [
+      "p_water",
+      "s12"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_national",
+    "type": "documentary_summary",
+    "text": "Choose France, 17 novembre 2025 : Éclairion annonce 2,5 Md€ en quatre ans sur plusieurs sites, dont 500 M€ pour le renforcement conjoint de Bruyères-le-Châtel et Bessé, 2 Md€ pour la Moselle. Éviter d’attribuer l’enveloppe nationale ou conjointe au seul projet local.",
+    "source_id": "s08",
+    "source_ids": [
+      "s08",
+      "s20",
+      "s21",
+      "s22"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_minister",
+    "type": "documentary_summary",
+    "text": "Anne Le Hénanff soutient publiquement l’investissement Éclairion et les implantations de data centers comme levier de souveraineté numérique ; cite précisément le volet Bruyères/Bessé. Le post et l’événement ne doivent pas être confondus en termes de date.",
+    "source_id": "s08",
+    "source_ids": [
+      "s08",
+      "s22"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_lepinois",
+    "type": "documentary_summary",
+    "text": "Le Républicain Lorrain cite Arnaud Lépinois comme PDG d’Éclairion en novembre 2025, décrivant le modèle de réemploi industriel dont Bessé fait partie. 400 MW annoncés pour Richemont et La Maxe, pas Bessé.",
+    "source_id": "s21",
+    "source_ids": [
+      "s21"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_deneau",
+    "type": "documentary_summary",
+    "text": "Selon Ouest-France Entreprises, Romain Deneau figure parmi les dirigeants venus présenter le projet au conseil municipal extraordinaire de Bessé le 24 novembre 2026. La fonction précise n’est pas établie dans cette publication.",
+    "source_id": "s10",
+    "source_ids": [
+      "s10"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_client",
+    "type": "documentary_summary",
+    "text": "Éclairion fournit des infrastructures d’hébergement, non nécessairement le matériel de calcul des clients. Mistral est cité comme client de Bruyères-le-Châtel en 2025 ; les hypothèses relatives à Bessé et aux autres clients ne sont pas confirmées.",
+    "source_id": "s23",
+    "source_ids": [
+      "s23",
+      "s13",
+      "s06"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_nuisance",
+    "type": "documentary_summary",
+    "text": "Le collectif craint bruit des équipements et des travaux, éclairage, humidité et rejets thermiques, ainsi que l’impact sur la qualité de vie. Ses comparaisons à Bruyères ne constituent pas une mesure des conditions futures à Bessé.",
+    "source_id": "s06",
+    "source_ids": [
+      "s06",
+      "s07",
+      "s12",
+      "s15",
+      "s16"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_env",
+    "type": "documentary_summary",
+    "text": "ViVantes et les associations contestent l’évaluation environnementale et le dimensionnement déclaré des groupes de secours ; L’Anticapitaliste évoque 19,5 MW et des démarches de dérogation chaleur/solaire. Les seuils, nature des puissances et obligations applicables doivent être contrôlés sur dossier, sans qualifier une fraude.",
+    "source_id": "s06",
+    "source_ids": [
+      "s06",
+      "s12",
+      "s16",
+      "s15",
+      "s04"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_context",
+    "type": "documentary_summary",
+    "text": "L’Humanité et France Inter situent Bessé parmi les mobilisations nationales. François Ruffin est cité pour une proposition de moratoire sur les data centers non souverains ; Laurence Allard analyse la contestation dans son ensemble. Pas de position spécifique locale documentée.",
+    "source_id": "s18",
+    "source_ids": [
+      "s18",
+      "s19"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_links",
+    "type": "documentary_summary",
+    "text": "Les intervenants de ViVantes évoquent des échanges et retour d’expérience de collectifs d’autres territoires (notamment autour du projet Rovaltain et de Fouju). Pas de coalition formelle avec un collectif identifié ni de transfert des conclusions des autres affaires.",
+    "source_id": "s06",
+    "source_ids": [
+      "s06",
+      "s16",
+      "s18"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_press",
+    "type": "documentary_summary",
+    "text": "Les médias recensés documentent les annonces, mobilisations ou enjeux techniques ; une couverture journalistique n’est pas une prise de position politique. Les reprises et résumés ne constituent pas des sources indépendantes supplémentaires.",
+    "source_id": "s02",
+    "source_ids": [
+      "s02",
+      "s03",
+      "s04",
+      "s05",
+      "s07",
+      "s09",
+      "s10",
+      "s13",
+      "s14",
+      "s15",
+      "s16",
+      "s17",
+      "s18",
+      "s19",
+      "s20",
+      "s21",
+      "s22",
+      "s23",
+      "p_of",
+      "p_sweet",
+      "p_sweet25"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_militant",
+    "type": "documentary_summary",
+    "text": "Le Mille Pattes, Révolution permanente et L’Anticapitaliste relaient les griefs et demandes des opposants avec un angle militant. Le contenu est attribué au média ou au collectif, non converti en preuve autonome d’irrégularité.",
+    "source_id": "s07",
+    "source_ids": [
+      "s07",
+      "s15",
+      "s16"
+    ],
+    "source_status": "qualified"
+  },
+  {
+    "id": "e_tikehau",
+    "type": "documentary_summary",
+    "text": "L’Anticapitaliste évoque Tikehau parmi les financeurs d’Éclairion ; aucune pièce confirmant un engagement spécifique à Bessé et aucun avis autonome du fonds dans le corpus.",
+    "source_id": "s16",
+    "source_ids": [
+      "s16",
+      "s15"
+    ],
+    "source_status": "qualified"
+  }
+]

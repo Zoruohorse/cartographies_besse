@@ -1,0 +1,650 @@
+[
+  {
+    "id": "project_besse",
+    "name": "Supercalculateur IA de Bessé-sur-Braye / Bonneveau",
+    "short_name": "Data center Bessé",
+    "description": "Projet Éclairion sur la friche Arjowiggins à cheval entre les deux communes ; 75 MW affichés, chantier en cours, recours contentieux.",
+    "categories": [
+      "project"
+    ],
+    "roles": [
+      "Projet central"
+    ]
+  },
+  {
+    "id": "eclairion",
+    "name": "Éclairion",
+    "short_name": "Éclairion",
+    "description": "Porteur et fournisseur d’infrastructure IA",
+    "categories": [
+      "porteurs"
+    ],
+    "roles": [
+      "Porteur et fournisseur d’infrastructure IA"
+    ]
+  },
+  {
+    "id": "eclairion_besse",
+    "name": "ECLAIRION BESSE",
+    "short_name": "ECLAIRION BESSE",
+    "description": "Société locale associée au projet",
+    "categories": [
+      "porteurs"
+    ],
+    "roles": [
+      "Société locale associée au projet"
+    ]
+  },
+  {
+    "id": "hpc",
+    "name": "HPC",
+    "short_name": "HPC",
+    "description": "Groupe de rattachement d’Éclairion",
+    "categories": [
+      "porteurs"
+    ],
+    "roles": [
+      "Groupe de rattachement d’Éclairion"
+    ]
+  },
+  {
+    "id": "cavalier",
+    "name": "Patrice Cavalier",
+    "short_name": "Patrice Cavalier",
+    "description": "Fondateur et actionnaire principal du groupe HPC (2025)",
+    "categories": [
+      "porteurs"
+    ],
+    "roles": [
+      "Fondateur et actionnaire principal du groupe HPC (2025)"
+    ]
+  },
+  {
+    "id": "sabatino",
+    "name": "François Sabatino",
+    "short_name": "François Sabatino",
+    "description": "Président d’Éclairion dans la presse de février 2025",
+    "categories": [
+      "porteurs"
+    ],
+    "roles": [
+      "Président d’Éclairion dans la presse de février 2025"
+    ]
+  },
+  {
+    "id": "lepinois",
+    "name": "Arnaud Lépinois",
+    "short_name": "Arnaud Lépinois",
+    "description": "PDG d’Éclairion cité en novembre 2025",
+    "categories": [
+      "porteurs"
+    ],
+    "roles": [
+      "PDG d’Éclairion cité en novembre 2025"
+    ]
+  },
+  {
+    "id": "deneau",
+    "name": "Romain Deneau",
+    "short_name": "Romain Deneau",
+    "description": "Dirigeant d’Éclairion cité en novembre 2026",
+    "categories": [
+      "porteurs"
+    ],
+    "roles": [
+      "Dirigeant d’Éclairion cité en novembre 2026"
+    ]
+  },
+  {
+    "id": "rte",
+    "name": "RTE",
+    "short_name": "RTE",
+    "description": "Gestionnaire du réseau de transport d’électricité",
+    "categories": [
+      "reseaux"
+    ],
+    "roles": [
+      "Gestionnaire du réseau de transport d’électricité"
+    ]
+  },
+  {
+    "id": "dept72",
+    "name": "Département de la Sarthe",
+    "short_name": "Département de la Sarthe",
+    "description": "Collectivité départementale",
+    "categories": [
+      "institutions"
+    ],
+    "roles": [
+      "Collectivité départementale"
+    ]
+  },
+  {
+    "id": "lemener",
+    "name": "Dominique Le Mèner",
+    "short_name": "Dominique Le Mèner",
+    "description": "Président du Conseil départemental de la Sarthe en 2025",
+    "categories": [
+      "institutions"
+    ],
+    "roles": [
+      "Président du Conseil départemental de la Sarthe en 2025"
+    ]
+  },
+  {
+    "id": "besse",
+    "name": "Commune de Bessé-sur-Braye",
+    "short_name": "Commune de Bessé-sur-Braye",
+    "description": "Collectivité d’implantation en Sarthe",
+    "categories": [
+      "institutions"
+    ],
+    "roles": [
+      "Collectivité d’implantation en Sarthe"
+    ]
+  },
+  {
+    "id": "bonneveau",
+    "name": "Commune de Bonneveau",
+    "short_name": "Commune de Bonneveau",
+    "description": "Collectivité d’implantation en Loir-et-Cher",
+    "categories": [
+      "institutions"
+    ],
+    "roles": [
+      "Collectivité d’implantation en Loir-et-Cher"
+    ]
+  },
+  {
+    "id": "raluy",
+    "name": "Hugues Raluy",
+    "short_name": "Hugues Raluy",
+    "description": "Maire de Bessé-sur-Braye cité en 2026",
+    "categories": [
+      "institutions"
+    ],
+    "roles": [
+      "Maire de Bessé-sur-Braye cité en 2026"
+    ]
+  },
+  {
+    "id": "huard",
+    "name": "Mickaël Huard",
+    "short_name": "Mickaël Huard",
+    "description": "Maire de Bonneveau cité en 2026",
+    "categories": [
+      "institutions"
+    ],
+    "roles": [
+      "Maire de Bonneveau cité en 2026"
+    ]
+  },
+  {
+    "id": "lacoche",
+    "name": "Jacques Lacoche",
+    "short_name": "Jacques Lacoche",
+    "description": "Ancien maire de Bessé-sur-Braye",
+    "categories": [
+      "institutions"
+    ],
+    "roles": [
+      "Ancien maire de Bessé-sur-Braye"
+    ]
+  },
+  {
+    "id": "pref72",
+    "name": "Préfecture de la Sarthe",
+    "short_name": "Préfecture de la Sarthe",
+    "description": "Autorité administrative, procédure eau",
+    "categories": [
+      "institutions"
+    ],
+    "roles": [
+      "Autorité administrative, procédure eau"
+    ]
+  },
+  {
+    "id": "pref41",
+    "name": "Préfecture de Loir-et-Cher",
+    "short_name": "Préfecture de Loir-et-Cher",
+    "description": "Autorité interpellée par la pétition",
+    "categories": [
+      "institutions"
+    ],
+    "roles": [
+      "Autorité interpellée par la pétition"
+    ]
+  },
+  {
+    "id": "jallet",
+    "name": "Sébastien Jallet",
+    "short_name": "Sébastien Jallet",
+    "description": "Préfet cité comme destinataire dans la pétition",
+    "categories": [
+      "institutions"
+    ],
+    "roles": [
+      "Préfet cité comme destinataire dans la pétition"
+    ]
+  },
+  {
+    "id": "zimet",
+    "name": "Joseph Zimet",
+    "short_name": "Joseph Zimet",
+    "description": "Préfet cité comme destinataire dans la pétition",
+    "categories": [
+      "institutions"
+    ],
+    "roles": [
+      "Préfet cité comme destinataire dans la pétition"
+    ]
+  },
+  {
+    "id": "ta_orleans",
+    "name": "Tribunal administratif d’Orléans",
+    "short_name": "Tribunal administratif d’Orléans",
+    "description": "Juridiction saisie du permis de Bonneveau",
+    "categories": [
+      "institutions"
+    ],
+    "roles": [
+      "Juridiction saisie du permis de Bonneveau"
+    ]
+  },
+  {
+    "id": "ta_nantes",
+    "name": "Tribunal administratif de Nantes",
+    "short_name": "Tribunal administratif de Nantes",
+    "description": "Juridiction saisie du dossier connexe",
+    "categories": [
+      "institutions"
+    ],
+    "roles": [
+      "Juridiction saisie du dossier connexe"
+    ]
+  },
+  {
+    "id": "ce",
+    "name": "Conseil d’État",
+    "short_name": "Conseil d’État",
+    "description": "Président de la section du contentieux saisi",
+    "categories": [
+      "institutions"
+    ],
+    "roles": [
+      "Président de la section du contentieux saisi"
+    ]
+  },
+  {
+    "id": "vivantes",
+    "name": "Collectif ViVantes",
+    "short_name": "Collectif ViVantes",
+    "description": "Collectif citoyen intercommunal",
+    "categories": [
+      "orgs"
+    ],
+    "roles": [
+      "Collectif citoyen intercommunal"
+    ]
+  },
+  {
+    "id": "jourdain",
+    "name": "Clément Jourdain",
+    "short_name": "Clément Jourdain",
+    "description": "Membre de ViVantes, de FNE et d’Attac cité",
+    "categories": [
+      "opposants"
+    ],
+    "roles": [
+      "Membre de ViVantes, de FNE et d’Attac cité"
+    ]
+  },
+  {
+    "id": "fne72",
+    "name": "France Nature Environnement Sarthe",
+    "short_name": "France Nature Environnement Sarthe",
+    "description": "Association requérante",
+    "categories": [
+      "orgs"
+    ],
+    "roles": [
+      "Association requérante"
+    ]
+  },
+  {
+    "id": "fne",
+    "name": "France Nature Environnement",
+    "short_name": "France Nature Environnement",
+    "description": "Réseau national cité comme soutien",
+    "categories": [
+      "orgs"
+    ],
+    "roles": [
+      "Réseau national cité comme soutien"
+    ]
+  },
+  {
+    "id": "attac",
+    "name": "ATTAC",
+    "short_name": "ATTAC",
+    "description": "Association requérante citée dans l’ordonnance",
+    "categories": [
+      "orgs"
+    ],
+    "roles": [
+      "Association requérante citée dans l’ordonnance"
+    ]
+  },
+  {
+    "id": "attac72",
+    "name": "ATTAC 72",
+    "short_name": "ATTAC 72",
+    "description": "Association locale requérante",
+    "categories": [
+      "orgs"
+    ],
+    "roles": [
+      "Association locale requérante"
+    ]
+  },
+  {
+    "id": "lehennanff",
+    "name": "Anne Le Hénanff",
+    "short_name": "Anne Le Hénanff",
+    "description": "Responsable politique et ministre déléguée chargée du numérique en 2025",
+    "categories": [
+      "institutions"
+    ],
+    "roles": [
+      "Responsable politique et ministre déléguée chargée du numérique en 2025"
+    ]
+  },
+  {
+    "id": "arjowiggins",
+    "name": "Arjowiggins",
+    "short_name": "Arjowiggins",
+    "description": "Ancienne papeterie, activité historique",
+    "categories": [
+      "porteurs"
+    ],
+    "roles": [
+      "Ancienne papeterie, activité historique"
+    ]
+  },
+  {
+    "id": "manikheir",
+    "name": "Manikheir",
+    "short_name": "Manikheir",
+    "description": "Entreprise de gants, autre activité industrielle",
+    "categories": [
+      "porteurs"
+    ],
+    "roles": [
+      "Entreprise de gants, autre activité industrielle"
+    ]
+  },
+  {
+    "id": "pmi",
+    "name": "Papermill Industries (PMI)",
+    "short_name": "Papermill Industries (PMI)",
+    "description": "Acquéreur historique du site selon le collectif",
+    "categories": [
+      "porteurs"
+    ],
+    "roles": [
+      "Acquéreur historique du site selon le collectif"
+    ]
+  },
+  {
+    "id": "tikehau",
+    "name": "Tikehau",
+    "short_name": "Tikehau",
+    "description": "Financeur de groupe évoqué dans un média militant",
+    "categories": [
+      "porteurs"
+    ],
+    "roles": [
+      "Financeur de groupe évoqué dans un média militant"
+    ]
+  },
+  {
+    "id": "ruffin",
+    "name": "François Ruffin",
+    "short_name": "François Ruffin",
+    "description": "Député cité dans le débat national",
+    "categories": [
+      "institutions"
+    ],
+    "roles": [
+      "Député cité dans le débat national"
+    ]
+  },
+  {
+    "id": "allard",
+    "name": "Laurence Allard",
+    "short_name": "Laurence Allard",
+    "description": "Sociologue citée dans L’Humanité",
+    "categories": [
+      "experts"
+    ],
+    "roles": [
+      "Sociologue citée dans L’Humanité"
+    ]
+  },
+  {
+    "id": "of",
+    "name": "Ouest-France / Le Maine Libre",
+    "short_name": "Ouest-France / Le Maine Libre",
+    "description": "Média ou plateforme documentaire",
+    "categories": [
+      "medias"
+    ],
+    "roles": [
+      "Média ou plateforme documentaire"
+    ]
+  },
+  {
+    "id": "actu",
+    "name": "actu.fr",
+    "short_name": "actu.fr",
+    "description": "Média ou plateforme documentaire",
+    "categories": [
+      "medias"
+    ],
+    "roles": [
+      "Média ou plateforme documentaire"
+    ]
+  },
+  {
+    "id": "cats",
+    "name": "Cat’s Eye Web",
+    "short_name": "Cat’s Eye Web",
+    "description": "Média ou plateforme documentaire",
+    "categories": [
+      "medias"
+    ],
+    "roles": [
+      "Média ou plateforme documentaire"
+    ]
+  },
+  {
+    "id": "globenet",
+    "name": "Globenet",
+    "short_name": "Globenet",
+    "description": "Média ou plateforme documentaire",
+    "categories": [
+      "medias"
+    ],
+    "roles": [
+      "Média ou plateforme documentaire"
+    ]
+  },
+  {
+    "id": "mille",
+    "name": "Le Mille Pattes",
+    "short_name": "Le Mille Pattes",
+    "description": "Média ou plateforme documentaire",
+    "categories": [
+      "medias"
+    ],
+    "roles": [
+      "Média ou plateforme documentaire"
+    ]
+  },
+  {
+    "id": "ici",
+    "name": "ici Sarthe",
+    "short_name": "ici Sarthe",
+    "description": "Média ou plateforme documentaire",
+    "categories": [
+      "medias"
+    ],
+    "roles": [
+      "Média ou plateforme documentaire"
+    ]
+  },
+  {
+    "id": "inter",
+    "name": "France Inter",
+    "short_name": "France Inter",
+    "description": "Média ou plateforme documentaire",
+    "categories": [
+      "medias"
+    ],
+    "roles": [
+      "Média ou plateforme documentaire"
+    ]
+  },
+  {
+    "id": "revper",
+    "name": "Révolution permanente",
+    "short_name": "Révolution permanente",
+    "description": "Média ou plateforme documentaire",
+    "categories": [
+      "medias"
+    ],
+    "roles": [
+      "Média ou plateforme documentaire"
+    ]
+  },
+  {
+    "id": "anticap",
+    "name": "L’Anticapitaliste",
+    "short_name": "L’Anticapitaliste",
+    "description": "Média ou plateforme documentaire",
+    "categories": [
+      "medias"
+    ],
+    "roles": [
+      "Média ou plateforme documentaire"
+    ]
+  },
+  {
+    "id": "nr",
+    "name": "La Nouvelle République",
+    "short_name": "La Nouvelle République",
+    "description": "Média ou plateforme documentaire",
+    "categories": [
+      "medias"
+    ],
+    "roles": [
+      "Média ou plateforme documentaire"
+    ]
+  },
+  {
+    "id": "huma",
+    "name": "L’Humanité",
+    "short_name": "L’Humanité",
+    "description": "Média ou plateforme documentaire",
+    "categories": [
+      "medias"
+    ],
+    "roles": [
+      "Média ou plateforme documentaire"
+    ]
+  },
+  {
+    "id": "tribune",
+    "name": "La Tribune",
+    "short_name": "La Tribune",
+    "description": "Média ou plateforme documentaire",
+    "categories": [
+      "medias"
+    ],
+    "roles": [
+      "Média ou plateforme documentaire"
+    ]
+  },
+  {
+    "id": "rl",
+    "name": "Le Républicain Lorrain",
+    "short_name": "Le Républicain Lorrain",
+    "description": "Média ou plateforme documentaire",
+    "categories": [
+      "medias"
+    ],
+    "roles": [
+      "Média ou plateforme documentaire"
+    ]
+  },
+  {
+    "id": "franceinfo",
+    "name": "Franceinfo",
+    "short_name": "Franceinfo",
+    "description": "Média ou plateforme documentaire",
+    "categories": [
+      "medias"
+    ],
+    "roles": [
+      "Média ou plateforme documentaire"
+    ]
+  },
+  {
+    "id": "jde",
+    "name": "Le Journal des Entreprises",
+    "short_name": "Le Journal des Entreprises",
+    "description": "Média ou plateforme documentaire",
+    "categories": [
+      "medias"
+    ],
+    "roles": [
+      "Média ou plateforme documentaire"
+    ]
+  },
+  {
+    "id": "sweet",
+    "name": "Sweet FM",
+    "short_name": "Sweet FM",
+    "description": "Média ou plateforme documentaire",
+    "categories": [
+      "medias"
+    ],
+    "roles": [
+      "Média ou plateforme documentaire"
+    ]
+  },
+  {
+    "id": "greenvoice",
+    "name": "GreenVoice",
+    "short_name": "GreenVoice",
+    "description": "Média ou plateforme documentaire",
+    "categories": [
+      "medias"
+    ],
+    "roles": [
+      "Média ou plateforme documentaire"
+    ]
+  },
+  {
+    "id": "pappers",
+    "name": "Pappers Justice",
+    "short_name": "Pappers Justice",
+    "description": "Média ou plateforme documentaire",
+    "categories": [
+      "medias"
+    ],
+    "roles": [
+      "Média ou plateforme documentaire"
+    ]
+  }
+]

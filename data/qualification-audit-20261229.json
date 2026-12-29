@@ -1,0 +1,294 @@
+{
+  "workbook": "Data center - Bessé-sur-Braye.xlsx",
+  "sha256": "bbcbf0236d12592c46444aaf2638347a3783a4c0c1d45ea332a7d375131d35d2",
+  "total_rows": 22,
+  "review": [
+    {
+      "excel_row": 2,
+      "source_id": "s02",
+      "decision": "Contradiction à vérifier",
+      "evidence_ids": [
+        "e_refere",
+        "e_third",
+        "e_water"
+      ],
+      "reason": "Titre et résumé contradictoires ; année erronée dans le résumé, corrigée à partir des sources datées ; troisième recours non confirmé."
+    },
+    {
+      "excel_row": 3,
+      "source_id": "s03",
+      "decision": "Intégration",
+      "evidence_ids": [
+        "e_perm",
+        "e_court",
+        "e_app",
+        "e_birds",
+        "e_petition"
+      ],
+      "reason": "Transfert juridictionnel confirmé par ordonnance ; allégations et chiffres attribués."
+    },
+    {
+      "excel_row": 4,
+      "source_id": "s04",
+      "decision": "Intégration",
+      "evidence_ids": [
+        "e_elec",
+        "e_flow",
+        "e_app"
+      ],
+      "reason": "Recours et valeurs techniques rapportées ; périmètre MW à vérifier."
+    },
+    {
+      "excel_row": 5,
+      "source_id": "s05",
+      "decision": "Corroboration / contexte",
+      "evidence_ids": [
+        "e_petition",
+        "e_meeting"
+      ],
+      "reason": "Compilation locale et internationale ; uniquement le volet local retenu, pas de lien avec les acteurs étrangers."
+    },
+    {
+      "excel_row": 6,
+      "source_id": "s06",
+      "decision": "Intégration partielle",
+      "evidence_ids": [
+        "e_meeting",
+        "e_vivantes",
+        "e_pmi",
+        "e_water",
+        "e_elec",
+        "e_jobs",
+        "e_links",
+        "e_env",
+        "e_birds",
+        "e_nuisance",
+        "e_third"
+      ],
+      "reason": "Transcription disponible intégralement jusqu’à la limite de cellule Excel (32 767 caractères) ; fin manquante. Intervenants identifiés seulement par prénom non individualisés, paroles qualifiées au niveau du collectif."
+    },
+    {
+      "excel_row": 7,
+      "source_id": "s07",
+      "decision": "Corroboration",
+      "evidence_ids": [
+        "e_militant",
+        "e_nuisance",
+        "e_vivantes"
+      ],
+      "reason": "Média associatif ; reprise des griefs."
+    },
+    {
+      "excel_row": 8,
+      "source_id": "s08",
+      "decision": "Intégration",
+      "evidence_ids": [
+        "e_minister",
+        "e_national"
+      ],
+      "reason": "Déclaration de soutien ; enveloppe conjointe, pas entièrement Bessé."
+    },
+    {
+      "excel_row": 9,
+      "source_id": "s09",
+      "decision": "Intégration",
+      "evidence_ids": [
+        "e_initial",
+        "e_jobs",
+        "e_arjowiggins"
+      ],
+      "reason": "Annonce de février 2025, vérifiée sur communication institutionnelle."
+    },
+    {
+      "excel_row": 10,
+      "source_id": "s10",
+      "decision": "Intégration",
+      "evidence_ids": [
+        "e_deneau",
+        "e_finance",
+        "e_jobs"
+      ],
+      "reason": "Présentation du 24 novembre ; financement et emploi déclaratifs."
+    },
+    {
+      "excel_row": 11,
+      "source_id": "s11",
+      "decision": "Intégration primaire",
+      "evidence_ids": [
+        "e_court",
+        "e_app",
+        "e_perm"
+      ],
+      "reason": "Ordonnance et procédure, pas jugement de fond."
+    },
+    {
+      "excel_row": 12,
+      "source_id": "s12",
+      "decision": "Intégration primaire",
+      "evidence_ids": [
+        "e_petition",
+        "e_pref",
+        "e_water",
+        "e_birds",
+        "e_elec",
+        "e_env"
+      ],
+      "reason": "Pétition : demandes et estimations, noms des destinataires non assimilés à des positions."
+    },
+    {
+      "excel_row": 13,
+      "source_id": "s13",
+      "decision": "Intégration",
+      "evidence_ids": [
+        "e_refere",
+        "e_third",
+        "e_water",
+        "e_elec",
+        "e_jobs",
+        "e_client"
+      ],
+      "reason": "Informations fin décembre ; date de publication non confirmée, client spéculatif non retenu."
+    },
+    {
+      "excel_row": 14,
+      "source_id": "s14",
+      "decision": "Corroboration",
+      "evidence_ids": [
+        "e_meeting",
+        "e_vivantes"
+      ],
+      "reason": "Reportage radio ; pas de représentativité statistique."
+    },
+    {
+      "excel_row": 15,
+      "source_id": "s15",
+      "decision": "Intégration attribuée",
+      "evidence_ids": [
+        "e_birds",
+        "e_third",
+        "e_meeting",
+        "e_militant",
+        "e_mayors"
+      ],
+      "reason": "Article militant ; accusations, estimation et récit de recours divergents."
+    },
+    {
+      "excel_row": 16,
+      "source_id": "s16",
+      "decision": "Intégration attribuée",
+      "evidence_ids": [
+        "e_env",
+        "e_birds",
+        "e_tikehau",
+        "e_militant",
+        "e_jobs"
+      ],
+      "reason": "Article militant ; version web publiée après la collecte, numéro du 12 novembre. Précisions à contrôler."
+    },
+    {
+      "excel_row": 17,
+      "source_id": "s17",
+      "decision": "Intégration",
+      "evidence_ids": [
+        "e_meeting",
+        "e_mayors",
+        "e_lacoche",
+        "e_third"
+      ],
+      "reason": "Résumé de réunion et témoignages."
+    },
+    {
+      "excel_row": 18,
+      "source_id": "s18",
+      "decision": "Contexte",
+      "evidence_ids": [
+        "e_context",
+        "e_links"
+      ],
+      "reason": "Acteurs nationaux distingués de mobilisation locale ; pas d’agrégation des autres sites."
+    },
+    {
+      "excel_row": 19,
+      "source_id": "s19",
+      "decision": "Contexte",
+      "evidence_ids": [
+        "e_context"
+      ],
+      "reason": "Reportage sur les contestations ; pas d’opposition locale attribuée à chaque acteur national."
+    },
+    {
+      "excel_row": 20,
+      "source_id": "s20",
+      "decision": "Corroboration",
+      "evidence_ids": [
+        "e_national"
+      ],
+      "reason": "Montants agrégés, non locaux."
+    },
+    {
+      "excel_row": 21,
+      "source_id": "s21",
+      "decision": "Intégration / contexte",
+      "evidence_ids": [
+        "e_lepinois",
+        "e_national"
+      ],
+      "reason": "Rôle d’Arnaud Lépinois ; les 400 MW sont propres aux sites mosellans."
+    },
+    {
+      "excel_row": 22,
+      "source_id": "s22",
+      "decision": "Intégration",
+      "evidence_ids": [
+        "e_national",
+        "e_minister"
+      ],
+      "reason": "Annonce nationale Choose France et volet Bessé/Bruyères."
+    },
+    {
+      "excel_row": 23,
+      "source_id": "s23",
+      "decision": "Intégration",
+      "evidence_ids": [
+        "e_project",
+        "e_hpc",
+        "e_rte",
+        "e_arjowiggins",
+        "e_client",
+        "e_jobs"
+      ],
+      "reason": "Historique du projet, rôles, client Bruyères seulement, prévisions historiques."
+    }
+  ],
+  "complementary_sources": [
+    "p_site",
+    "p_portfolio",
+    "p_dept",
+    "p_water",
+    "p_of",
+    "p_sweet",
+    "p_sweet25",
+    "p_reg"
+  ],
+  "limits": [
+    "Corpus de 22 lignes ; lecture intégrale des cellules disponibles, non des articles payants non fournis. La ligne 6 est tronquée à 32 767 caractères ; d’autres cellules sont des résumés.",
+    "Les sources complémentaires indexées ont été consultées ; accès intégral aux pièces préfectorales non obtenu.",
+    "Les dates de collecte ne sont pas automatiquement des publications ; seules les dates qualifiées alimentent le graphique.",
+    "Les dates de publication déduites d’URL ou des événements ont été distinguées ; plusieurs restent inconnues.",
+    "Les estimations de puissance, eau et emplois ne sont pas des mesures. Les allégations environnementales et actes judiciaires ne doivent pas être confondus.",
+    "Les médias et acteurs d’autres dossiers ne sont pas assimilés à des adversaires locaux. Les participants de la réunion non identifiés avec certitude ne sont pas individualisés.",
+    "Le recours eau est annoncé et antérieurement évoqué de façon contradictoire ; déposer et contester ne sont pas nécessairement la même étape."
+  ],
+  "counts": {
+    "actors": 53,
+    "relations": 69,
+    "evidence": 38,
+    "sources": 30,
+    "milestones": 18,
+    "facts": 14,
+    "griefs": 6,
+    "vigilance": 13,
+    "direct_dated": 22,
+    "context_dated": 4
+  }
+}

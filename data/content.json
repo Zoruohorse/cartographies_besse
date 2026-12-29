@@ -1,0 +1,353 @@
+{
+  "project_status": "Chantier en cours (rapporté) ; recours au fond et référé ; exploitation non établie",
+  "project_summary": "Projet d’AI Factory d’Éclairion à cheval sur Bessé-sur-Braye et Bonneveau. 75 MW affichés et échéance 2032 ; 600 M€ annoncés. Les oppositions portent sur eau, énergie, biodiversité, nuisances, concertation et emplois. L’ordonnance du 2 octobre porte sur la compétence, non sur la légalité au fond.",
+  "fact_sheet": [
+    {
+      "id": "f01",
+      "label": "Implantation",
+      "value": "Bessé-sur-Braye (72) / Bonneveau (41)",
+      "qualifier": "Ancienne friche papetière, projet transfrontalier entre deux départements et régions.",
+      "evidence_ids": [
+        "e_project",
+        "e_perm"
+      ]
+    },
+    {
+      "id": "f02",
+      "label": "Porteur",
+      "value": "Éclairion / ECLAIRION BESSE",
+      "qualifier": "Hébergement de calcul intensif ; clients locaux non confirmés.",
+      "evidence_ids": [
+        "e_project",
+        "e_reg",
+        "e_client"
+      ]
+    },
+    {
+      "id": "f03",
+      "label": "Surface",
+      "value": "9 ha",
+      "qualifier": "Surface annoncée pour le projet, distincte du reste de la friche.",
+      "evidence_ids": [
+        "e_project"
+      ]
+    },
+    {
+      "id": "f04",
+      "label": "Puissance affichée",
+      "value": "75 MW",
+      "qualifier": "Site officiel consulté ; définition de la puissance et calendrier effectif à vérifier.",
+      "evidence_ids": [
+        "e_elec",
+        "e_project"
+      ]
+    },
+    {
+      "id": "f05",
+      "label": "Autres puissances citées",
+      "value": "120 MW (2025) ; 66 à 124 MW rapportés",
+      "qualifier": "150 MW : hypothèse du collectif, non capacité contractualisée.",
+      "evidence_ids": [
+        "e_elec"
+      ]
+    },
+    {
+      "id": "f06",
+      "label": "Investissement",
+      "value": "600 M€ annoncés",
+      "qualifier": "160 M€ première tranche selon la présentation relayée ; ne pas assimiler aux dépenses réalisées.",
+      "evidence_ids": [
+        "e_finance",
+        "e_initial"
+      ]
+    },
+    {
+      "id": "f07",
+      "label": "Emplois",
+      "value": "80–120 annoncés en 2025",
+      "qualifier": "Prévisions ultérieures variables ; 20–30 selon le collectif. Périmètres non comparables.",
+      "evidence_ids": [
+        "e_jobs"
+      ]
+    },
+    {
+      "id": "f08",
+      "label": "Eau",
+      "value": "25 000 m³/an max selon le porteur",
+      "qualifier": "50 000 m³/an estimation ViVantes ; 105 m³/h débit maximal rapporté. Prélèvement et consommation à clarifier.",
+      "evidence_ids": [
+        "e_water",
+        "e_flow"
+      ]
+    },
+    {
+      "id": "f09",
+      "label": "Accès électrique",
+      "value": "Poste RTE proche",
+      "qualifier": "Pas de raccordement ferme, puissance contractualisée ou date établie dans les sources.",
+      "evidence_ids": [
+        "e_rte"
+      ]
+    },
+    {
+      "id": "f10",
+      "label": "État des travaux",
+      "value": "Chantier en cours rapporté",
+      "qualifier": "Début été 2026 ; exploitation commerciale non établie.",
+      "evidence_ids": [
+        "e_work"
+      ]
+    },
+    {
+      "id": "f11",
+      "label": "Mise en service / achèvement",
+      "value": "2032",
+      "qualifier": "Échéance du site officiel ; ancien calendrier 2026–2028 désormais non retenu comme date ferme.",
+      "evidence_ids": [
+        "e_project",
+        "e_initial"
+      ]
+    },
+    {
+      "id": "f12",
+      "label": "Permis",
+      "value": "26 juin 2026",
+      "qualifier": "Deux permis selon la presse ; permis Bonneveau confirmé par ordonnance.",
+      "evidence_ids": [
+        "e_perm",
+        "e_court"
+      ]
+    },
+    {
+      "id": "f13",
+      "label": "Contentieux",
+      "value": "Au fond + référé",
+      "qualifier": "Deux permis contestés ; transmission au Conseil d’État. Référé du 11 décembre, audience annoncée janvier. Démarche eau non confirmée.",
+      "evidence_ids": [
+        "e_app",
+        "e_court",
+        "e_refere",
+        "e_third"
+      ]
+    },
+    {
+      "id": "f14",
+      "label": "Pétition",
+      "value": "1 900 puis environ 5 800 signatures rapportées",
+      "qualifier": "Comptages hétérogènes, non mesures d’opinion représentatives.",
+      "evidence_ids": [
+        "e_petition"
+      ]
+    }
+  ],
+  "milestones": [
+    {
+      "id": "m01",
+      "date": "2019-01-01",
+      "period_precision": "year",
+      "status": "documented",
+      "title": "Fermeture de la papeterie Arjowiggins",
+      "details": "Perte de plusieurs centaines d’emplois ; héritage industriel du site.",
+      "evidence_ids": [
+        "e_arjowiggins"
+      ]
+    },
+    {
+      "id": "m02",
+      "date": "2025-02-07",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Annonce de l’implantation",
+      "details": "Département : investissement annoncé de 600 M€, 120 MW et perspectives d’emploi.",
+      "evidence_ids": [
+        "e_initial",
+        "e_jobs"
+      ]
+    },
+    {
+      "id": "m03",
+      "date": "2025-02-13",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Présentation du projet industriel",
+      "details": "Le Journal des Entreprises présente le foncier, le groupe HPC et le modèle d’hébergement.",
+      "evidence_ids": [
+        "e_hpc",
+        "e_project",
+        "e_rte"
+      ]
+    },
+    {
+      "id": "m04",
+      "date": "2025-09-02",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Établissement siège de la société locale",
+      "details": "Date de création de l’établissement ECLAIRION BESSE selon l’annuaire officiel.",
+      "evidence_ids": [
+        "e_reg"
+      ]
+    },
+    {
+      "id": "m05",
+      "date": "2025-11-17",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Choose France",
+      "details": "Annonce nationale 2,5 Md€ ; volet Bessé/Bruyères de 500 M€ conjoint.",
+      "evidence_ids": [
+        "e_national",
+        "e_minister"
+      ]
+    },
+    {
+      "id": "m06",
+      "date": "2026-06-26",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Permis de construire",
+      "details": "Permis signés dans les deux communes selon la presse ; celui de Bonneveau confirmé judiciairement.",
+      "evidence_ids": [
+        "e_perm"
+      ]
+    },
+    {
+      "id": "m07",
+      "date": "2026-07-01",
+      "period_precision": "month",
+      "status": "documented",
+      "title": "Mobilisation et lancement du chantier",
+      "details": "Formation de ViVantes à l’été et démarrage rapporté en juillet-août, date exacte incertaine.",
+      "evidence_ids": [
+        "e_work",
+        "e_vivantes"
+      ]
+    },
+    {
+      "id": "m08",
+      "date": "2026-08-11",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Procédure eau",
+      "details": "Lettre d’accord et récépissé répertoriés par le registre de la préfecture.",
+      "evidence_ids": [
+        "e_water"
+      ]
+    },
+    {
+      "id": "m09",
+      "date": "2026-08-26",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Recours contre les permis",
+      "details": "Dépôt par FNE Sarthe, ATTAC et ATTAC 72 ; deux dossiers géographiques connexes.",
+      "evidence_ids": [
+        "e_app"
+      ]
+    },
+    {
+      "id": "m10",
+      "date": "2026-09-18",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Opposition relayée dans les médias",
+      "details": "Sweet FM cite Clément Jourdain et les préoccupations du collectif.",
+      "evidence_ids": [
+        "e_jourdain",
+        "e_vivantes"
+      ]
+    },
+    {
+      "id": "m11",
+      "date": "2026-10-02",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Transmission au Conseil d’État",
+      "details": "Ordonnance d’Orléans : compétence à déterminer, aucun jugement de fond.",
+      "evidence_ids": [
+        "e_court"
+      ]
+    },
+    {
+      "id": "m12",
+      "date": "2026-10-31",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Réunion publique de ViVantes à Bonneveau",
+      "details": "Environ 130–170 participants selon les comptes rendus ; pétition, échange et présentation des préoccupations.",
+      "evidence_ids": [
+        "e_meeting"
+      ]
+    },
+    {
+      "id": "m13",
+      "date": "2026-11-24",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Conseil municipal extraordinaire",
+      "details": "Présentation Éclairion à Bessé ; montants, phasage et calendrier rapportés.",
+      "evidence_ids": [
+        "e_deneau",
+        "e_finance"
+      ]
+    },
+    {
+      "id": "m14",
+      "date": "2026-12-11",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Référé-suspension rapporté",
+      "details": "Presse de décembre : dépôt d’une demande de suspension ; aucun résultat établi.",
+      "evidence_ids": [
+        "e_refere"
+      ]
+    },
+    {
+      "id": "m15",
+      "date": "2026-12-23",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Etat du contentieux dans la presse",
+      "details": "Deux types de recours rapportés ; chantier en cours.",
+      "evidence_ids": [
+        "e_refere",
+        "e_work"
+      ]
+    },
+    {
+      "id": "m16",
+      "date": "2027-01-06",
+      "period_precision": "day",
+      "status": "forecast",
+      "title": "Audience annoncée du référé",
+      "details": "Date annoncée dans la presse ; tenue et résultat à vérifier.",
+      "evidence_ids": [
+        "e_refere"
+      ]
+    },
+    {
+      "id": "m17",
+      "date": "2027-01-01",
+      "period_precision": "month",
+      "status": "forecast",
+      "title": "Démarche loi sur l’eau envisagée",
+      "details": "Annonce et formulations divergentes ; nature, date de dépôt et juridiction à confirmer.",
+      "evidence_ids": [
+        "e_third"
+      ]
+    },
+    {
+      "id": "m18",
+      "date": "2032-01-01",
+      "period_precision": "year",
+      "status": "forecast",
+      "title": "Échéance de développement affichée",
+      "details": "Calendrier annoncé par Éclairion ; aucune garantie de livraison.",
+      "evidence_ids": [
+        "e_project"
+      ]
+    }
+  ],
+  "methodology": "Chronologie des événements, distincte du graphique des premières références datées. Les prévisions ne sont pas des faits réalisés.",
+  "last_updated": "2026-12-29"
+}

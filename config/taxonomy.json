@@ -1,0 +1,238 @@
+{
+  "categories": {
+    "all": {
+      "label": "Tous les acteurs",
+      "color": "#64748b"
+    },
+    "project": {
+      "label": "Projet central",
+      "color": "#0f172a"
+    },
+    "porteurs": {
+      "label": "Porteurs et économie",
+      "color": "#312e81"
+    },
+    "institutions": {
+      "label": "Institutions et collectivités",
+      "color": "#2563eb"
+    },
+    "reseaux": {
+      "label": "Gestionnaires de réseaux",
+      "color": "#0891b2"
+    },
+    "opposants": {
+      "label": "Opposants et experts",
+      "color": "#ef4444"
+    },
+    "orgs": {
+      "label": "Organisations et collectifs",
+      "color": "#10b981"
+    },
+    "experts": {
+      "label": "Experts et débat public",
+      "color": "#8b5cf6"
+    },
+    "medias": {
+      "label": "Médias et sources",
+      "color": "#64748b"
+    }
+  },
+  "stances": {
+    "all": {
+      "label": "Toutes les positions",
+      "color": "#64748b"
+    },
+    "opposed": {
+      "label": "Opposé ou critique",
+      "color": "#ef4444"
+    },
+    "favorable": {
+      "label": "Favorable ou soutien",
+      "color": "#22c55e"
+    },
+    "neutral": {
+      "label": "Prudent ou rôle institutionnel",
+      "color": "#f59e0b"
+    },
+    "unknown": {
+      "label": "Position non renseignée",
+      "color": "#64748b"
+    }
+  },
+  "certainty_levels": {
+    "high": {
+      "label": "Haute"
+    },
+    "medium": {
+      "label": "Moyenne"
+    },
+    "low": {
+      "label": "Faible"
+    },
+    "unqualified": {
+      "label": "Non qualifiée"
+    }
+  },
+  "relation_types": {
+    "Porteur du projet": {
+      "label": "Porteur du projet",
+      "directed": false
+    },
+    "Exploitant informatique": {
+      "label": "Exploitant informatique",
+      "directed": false
+    },
+    "Bail / foncier": {
+      "label": "Bail / foncier",
+      "directed": false
+    },
+    "Partenariat technique": {
+      "label": "Partenariat technique",
+      "directed": false
+    },
+    "Fonction professionnelle": {
+      "label": "Fonction professionnelle",
+      "directed": false
+    },
+    "Raccordement électrique": {
+      "label": "Raccordement électrique",
+      "directed": false
+    },
+    "Raccordement gazier": {
+      "label": "Raccordement gazier",
+      "directed": false
+    },
+    "Instruction administrative": {
+      "label": "Instruction administrative",
+      "directed": false
+    },
+    "Facilitation territoriale": {
+      "label": "Facilitation territoriale",
+      "directed": false
+    },
+    "Soutien": {
+      "label": "Soutien",
+      "directed": false
+    },
+    "Opposition documentée": {
+      "label": "Opposition documentée",
+      "directed": false
+    },
+    "Membre": {
+      "label": "Membre",
+      "directed": false
+    },
+    "Expertise / critique": {
+      "label": "Expertise / critique",
+      "directed": false
+    },
+    "Fourniture technique": {
+      "label": "Fourniture technique",
+      "directed": false
+    },
+    "Source / couverture": {
+      "label": "Source / couverture",
+      "directed": false
+    },
+    "Contexte territorial": {
+      "label": "Contexte territorial",
+      "directed": false
+    },
+    "Mention / demande de débat": {
+      "label": "Mention / demande de débat",
+      "directed": false
+    },
+    "Ancien site industriel": {
+      "label": "Ancien site industriel",
+      "directed": false
+    },
+    "Analyse / données": {
+      "label": "Analyse / données",
+      "directed": false
+    },
+    "Recours contentieux": {
+      "label": "Recours contentieux",
+      "directed": false
+    },
+    "Instruction juridictionnelle": {
+      "label": "Instruction juridictionnelle",
+      "directed": false
+    },
+    "Actionnariat": {
+      "label": "Actionnariat",
+      "directed": false
+    },
+    "Mandat": {
+      "label": "Mandat",
+      "directed": false
+    },
+    "Transmission juridictionnelle": {
+      "label": "Transmission juridictionnelle",
+      "directed": false
+    }
+  },
+  "timeline": {
+    "grouping": "month",
+    "event_type": "first_documented_appearance",
+    "default_mode": "cumulative",
+    "default_scope": "direct",
+    "categories": [
+      {
+        "id": "elus",
+        "label": "Élus et responsables",
+        "color": "#9379bc"
+      },
+      {
+        "id": "associations",
+        "label": "Associations et riverains",
+        "color": "#dc9067"
+      },
+      {
+        "id": "entreprises",
+        "label": "Entreprises et filières",
+        "color": "#12978e"
+      },
+      {
+        "id": "institutions",
+        "label": "Institutions et services",
+        "color": "#3577a8"
+      },
+      {
+        "id": "experts",
+        "label": "Experts et enquête",
+        "color": "#7b9e71"
+      },
+      {
+        "id": "medias",
+        "label": "Médias (hors graphique)",
+        "color": "#94a3b8"
+      }
+    ],
+    "stances": [
+      {
+        "id": "opposed",
+        "label": "Opposés ou critiques",
+        "color": "#dc2626"
+      },
+      {
+        "id": "favorable",
+        "label": "Favorables ou soutiens",
+        "color": "#16a34a"
+      },
+      {
+        "id": "neutral",
+        "label": "Prudents / institutionnels",
+        "color": "#f59e0b"
+      },
+      {
+        "id": "unknown",
+        "label": "Position non établie",
+        "color": "#94a3b8"
+      }
+    ],
+    "methodology": "Le cumul suit la première mention datée parmi les preuves. Acteurs composites et médias exclus des comptes pour ne pas double compter. Par position classe les positions actuelles des fiches sans suggérer une évolution historique des opinions.",
+    "excluded_actor_categories": [
+      "medias"
+    ]
+  }
+}
